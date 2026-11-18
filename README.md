@@ -1,28 +1,42 @@
 # ZAREF Commerce Marketing Website
 
-Public marketing, discovery, and growth website for ZAREF Commerce.
+Public marketing, discovery and growth website for ZAREF Commerce.
 
-## Domain responsibilities
+## Domains
+- `commerce.zaref.in`: public marketing website, SEO pages, resources and merchant tools.
+- `merchant.zaref.in`: separate merchant application. Login and signup CTAs redirect here.
+- Commerce Core remains a separate backend used by the merchant application through versioned APIs.
 
-- `commerce.zaref.in`: Public marketing website, SEO pages, resources, and free merchant tools.
-- `merchant.zaref.in`: Merchant application. Authentication and merchant operations remain in the separate application repository.
-- Commerce Core remains a separate backend accessed through its versioned APIs by the merchant application.
-
-## Engineering principles
-
-- Next.js App Router and TypeScript.
-- Tailwind CSS and shadcn/ui.
-- Lucide icons with a consistent icon system.
-- Server Components by default; Client Components only for interactive UI.
-- Feature-oriented, reusable components with separate configuration, content, hooks, libraries, services, stores, and types where justified.
-- SEO-first routing, metadata, canonical URLs, structured data, sitemap, and robots directives.
-- Accessible, responsive, performance-conscious implementation.
-- No invented customer counts, testimonials, integrations, or product capabilities.
-
-## Repository scope
-
-This repository contains only the public marketing website. It must not duplicate merchant authentication, dashboard functionality, or commerce business logic.
+## Stack
+- Next.js App Router + TypeScript
+- Tailwind CSS v4
+- shadcn/ui conventions (New York style, CSS variables, Lucide icons)
+- Server Components by default; Client Components only for interactive UI
 
 ## Local development
+Requirements: Node.js 20.9+.
 
-Setup instructions will be added with the application scaffold.
+```bash
+npm install
+npm run dev
+```
+
+## Quality checks
+```bash
+npm run lint
+npm run typecheck
+npm run build
+```
+
+## Architecture
+- `src/app`: routes, layouts, metadata, sitemap and robots.
+- `src/components/brand`: brand components.
+- `src/components/layout`: shared site chrome.
+- `src/components/marketing`: marketing page sections.
+- `src/config`: site and navigation configuration.
+- `src/lib`: reusable utilities.
+- `src/hooks`, `src/services`, `src/stores`, `src/types`: add when supported by actual requirements; avoid empty abstractions.
+
+This repository does not implement merchant authentication, dashboard features or commerce business logic.
+
+Initial marketing copy is conservative. Verify capabilities against Commerce Apps and Core before publishing feature-specific claims, pricing, integrations, customer stories or performance statements.
