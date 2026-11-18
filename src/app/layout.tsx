@@ -1,0 +1,9 @@
+import type { Metadata, Viewport } from "next";
+import { Geist, Geist_Mono } from "next/font/google";
+import { siteConfig } from "@/config/site";
+import "./globals.css";
+const geist=Geist({variable:"--font-geist-sans",subsets:["latin"],display:"swap"});
+const geistMono=Geist_Mono({variable:"--font-geist-mono",subsets:["latin"],display:"swap"});
+export const metadata:Metadata={metadataBase:new URL(siteConfig.url),title:{default:"ZAREF Commerce | A clearer way to run commerce",template:"%s | ZAREF Commerce"},description:siteConfig.description,applicationName:siteConfig.name,alternates:{canonical:"/"},openGraph:{type:"website",locale:"en_IN",siteName:siteConfig.name,title:"ZAREF Commerce | A clearer way to run commerce",description:siteConfig.description,url:siteConfig.url},twitter:{card:"summary_large_image",title:"ZAREF Commerce",description:siteConfig.description},robots:{index:true,follow:true}};
+export const viewport:Viewport={themeColor:"#ffffff",width:"device-width",initialScale:1};
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en" className={geist.variable+" "+geistMono.variable}><body className="min-h-screen bg-white font-sans text-slate-900 antialiased">{children}</body></html>}
