@@ -1,0 +1,5 @@
+@import "tailwindcss";
+:root{--background:#fff;--foreground:#07152d;--brand:#155eef;--brand-strong:#1746c8;--muted:#64748b}
+@theme inline{--color-background:var(--background);--color-foreground:var(--foreground);--font-sans:var(--font-geist-sans);--font-mono:var(--font-geist-mono)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{background:var(--background);color:var(--foreground)}::selection{background:rgba(37,99,235,.16);color:#07152d}a{text-decoration:none}button,a{-webkit-tap-highlight-color:transparent}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
