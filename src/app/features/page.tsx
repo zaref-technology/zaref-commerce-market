@@ -9,7 +9,7 @@ import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Commerce Platform Features",
-  description: "Explore ZAREF Commerce features for online storefronts, product catalogues, inventory, orders, payments, customer engagement and business insights.",
+  description: "Explore ZAREF Commerce capabilities for branded storefronts, product catalogues, variants, collections, inventory, orders and payment configuration.",
   alternates: { canonical: "/features" },
   openGraph: {
     title: "ZAREF Commerce Platform Features",
@@ -28,7 +28,7 @@ export default function FeaturesPage() {
           <div className="mx-auto max-w-[1240px] px-5 pb-20 pt-20 sm:px-8 sm:pb-24 sm:pt-28">
             <p className="text-xs font-bold uppercase tracking-[.18em] text-blue-700">Platform capabilities</p>
             <h1 className="mt-5 max-w-3xl text-4xl font-semibold leading-[1.04] tracking-[-.065em] text-[#07152d] sm:text-6xl">Everything around your online store, more connected.</h1>
-            <p className="mt-7 max-w-2xl text-base leading-8 text-slate-600">From building your storefront and organising products to managing orders and customer activity, ZAREF Commerce brings the essential parts of online selling into one merchant workspace.</p>
+            <p className="mt-7 max-w-2xl text-base leading-8 text-slate-600">Build a branded storefront, organise products and manage essential inventory and order workflows from one merchant workspace. Designed for Indian product businesses, with onboarding currently arranged through the ZAREF team.</p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <Link href="https://merchant.zaref.in/login" className="inline-flex h-12 items-center justify-center gap-2 rounded-full bg-blue-700 px-6 text-sm font-semibold text-white hover:bg-blue-800">Merchant login <ArrowUpRight size={16}/></Link>
               <Link href="/solutions" className="inline-flex h-12 items-center justify-center rounded-full border border-slate-300 bg-white px-6 text-sm font-semibold text-slate-700 hover:bg-slate-50">Explore solutions</Link>
@@ -45,7 +45,7 @@ export default function FeaturesPage() {
             <div className="rounded-[24px] border border-blue-100 bg-[#f7faff] p-8 sm:p-10">
               <p className="text-xs font-bold uppercase tracking-[.18em] text-blue-700">Payment provider options</p>
               <h2 className="mt-4 text-2xl font-semibold tracking-tight text-[#07152d]">Connect the payment providers your business uses.</h2>
-              <p className="mt-3 max-w-2xl text-sm leading-7 text-slate-600">The provider registry includes Razorpay, Cashfree Payments, PayU and Stripe. Provider activation is subject to merchant credentials, connection checks and verification.</p>
+              <p className="mt-3 max-w-2xl text-sm leading-7 text-slate-600">The provider registry includes Razorpay, Cashfree Payments, PayU and Stripe. Live activation depends on merchant credentials, provider-side checks and successful verification. Confirm the provider setup available for your business during onboarding.</p>
               <div className="mt-7 flex flex-wrap gap-2">
                 {["Razorpay","Cashfree Payments","PayU","Stripe"].map((name)=><span key={name} className="rounded-full border border-slate-200 bg-white px-4 py-2 text-xs font-semibold text-slate-700">{name}</span>)}
               </div>
