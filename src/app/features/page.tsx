@@ -30,8 +30,8 @@ export default function FeaturesPage() {
             <h1 className="mt-5 max-w-3xl text-4xl font-semibold leading-[1.04] tracking-[-.065em] text-[#07152d] sm:text-6xl">Everything around your online store, more connected.</h1>
             <p className="mt-7 max-w-2xl text-base leading-8 text-slate-600">From building your storefront and organising products to managing orders and customer activity, ZAREF Commerce brings the essential parts of online selling into one merchant workspace.</p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-              <Link href="https://merchant.zaref.in/signup" className="inline-flex h-12 items-center justify-center gap-2 rounded-full bg-blue-700 px-6 text-sm font-semibold text-white hover:bg-blue-800">Get started <ArrowUpRight size={16}/></Link>
-              <Link href="/#contact" className="inline-flex h-12 items-center justify-center rounded-full border border-slate-300 bg-white px-6 text-sm font-semibold text-slate-700 hover:bg-slate-50">Talk to our team</Link>
+              <Link href="https://merchant.zaref.in/login" className="inline-flex h-12 items-center justify-center gap-2 rounded-full bg-blue-700 px-6 text-sm font-semibold text-white hover:bg-blue-800">Merchant login <ArrowUpRight size={16}/></Link>
+              <Link href="/#contact" className="inline-flex h-12 items-center justify-center rounded-full border border-slate-300 bg-white px-6 text-sm font-semibold text-slate-700 hover:bg-slate-50">Merchant access</Link>
             </div>
           </div>
         </section>
