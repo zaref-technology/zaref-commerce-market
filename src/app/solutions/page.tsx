@@ -7,7 +7,7 @@ import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Commerce Solutions for Growing Businesses",
-  description: "Explore how ZAREF Commerce helps product businesses, independent retailers and growing teams manage online storefronts and commerce operations.",
+  description: "Explore how ZAREF Commerce helps Indian product brands, independent retailers and growing teams build branded storefronts and organise catalogue, inventory and order workflows.",
   alternates: { canonical: "/solutions" },
   openGraph: {
     title: "Commerce Solutions for Growing Businesses | ZAREF Commerce",
@@ -29,14 +29,14 @@ const audiences = [
     eyebrow: "Independent retailers",
     title: "Give everyday selling a more organised home.",
     description: "Keep your store information, stock availability and customer orders connected as your online business develops.",
-    points: ["Inventory and stock workflows", "Order management", "Customer and review activity"],
+    points: ["Inventory workflows", "Order management", "Product catalogue organisation"],
   },
   {
     icon: Building2,
     eyebrow: "Growing teams",
     title: "Create room for the next stage of commerce.",
     description: "Bring more of the work around your online store into a merchant workspace designed to support evolving business needs.",
-    points: ["Team and merchant workspace", "Business insights and reports", "Payment and service integrations"],
+    points: ["Merchant workspace", "Catalogue and order operations", "Payment provider configuration"],
   },
 ];
 
@@ -49,7 +49,7 @@ export default function SolutionsPage() {
           <div className="mx-auto max-w-[1240px] px-5 pb-20 pt-20 sm:px-8 sm:pb-24 sm:pt-28">
             <p className="text-xs font-bold uppercase tracking-[.18em] text-blue-700">Solutions</p>
             <h1 className="mt-5 max-w-3xl text-4xl font-semibold leading-[1.04] tracking-[-.065em] text-[#07152d] sm:text-6xl">Commerce should fit the way your business works.</h1>
-            <p className="mt-7 max-w-2xl text-base leading-8 text-slate-600">Whether you are taking your first products online or organising a growing operation, start with the tools that help you run your store and serve your customers.</p>
+            <p className="mt-7 max-w-2xl text-base leading-8 text-slate-600">For Indian product businesses moving towards a more organised online presence, ZAREF brings the branded storefront and essential merchant workflows into one workspace. Merchant access is currently arranged with the ZAREF team.</p>
             <Link href="https://merchant.zaref.in/login" className="mt-9 inline-flex h-12 items-center gap-2 rounded-full bg-blue-700 px-6 text-sm font-semibold text-white hover:bg-blue-800">Merchant login <ArrowUpRight size={16}/></Link>
           </div>
         </section>
