@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   title: "Contact and Merchant Onboarding",
   description: "Learn how to start a conversation about ZAREF Commerce and arrange merchant workspace onboarding.",
   alternates: { canonical: "/contact" },
-  openGraph: { title: "Contact ZAREF Commerce", description: "Discuss your store and merchant onboarding with the ZAREF team.", url: siteConfig.url + "/contact" },
+  openGraph: { images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Contact ZAREF Commerce" }], title: "Contact ZAREF Commerce", description: "Discuss your store and merchant onboarding with the ZAREF team.", url: siteConfig.url + "/contact" },
 };
 
 const paths = [
