@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "ZAREF Commerce",
-  description: "A commerce platform to manage your storefront, products, inventory, orders and customer journeys from one merchant workspace.",
+  description: "Commerce infrastructure for growing Indian product businesses: build a branded storefront and manage product catalogue, inventory and orders from one merchant workspace.",
   url: "https://commerce.zaref.in",
   merchantUrl: "https://merchant.zaref.in",
   locale: "en_IN",
@@ -10,5 +10,5 @@ export const primaryNavigation = [
   { label: "Platform", href: "/#platform" },
   { label: "Features", href: "/features" },
   { label: "Solutions", href: "/solutions" },
-  { label: "Contact", href: "/#contact" },
+  { label: "Getting started", href: "/#contact" },
 ] as const;

@@ -1,32 +1,25 @@
 import type { LucideIcon } from "lucide-react";
-import {
-  Activity, Bot, Boxes, CreditCard, Globe2, HeartHandshake, Layers3,
-  Mail, PackageCheck, Percent, PlugZap, ShoppingBag, Truck, Users,
-} from "lucide-react";
+import { Boxes, CreditCard, Layers3, PackageCheck, ShoppingBag, Truck, Upload, SlidersHorizontal, Store } from "lucide-react";
 
 export interface CommerceFeature {
   title: string;
   description: string;
   icon: LucideIcon;
-  group: "Store" | "Operations" | "Growth";
+  group: "Store" | "Operations" | "Setup";
 }
 
 export const commerceFeatures: CommerceFeature[] = [
-  { title: "Online storefront", description: "Create a customer-facing store with product pages, collections, content sections and a shopping journey.", icon: ShoppingBag, group: "Store" },
-  { title: "Product catalogue", description: "Organise products, categories, images and the details customers need to make a decision.", icon: Boxes, group: "Store" },
-  { title: "Store content", description: "Shape key storefront pages and sections around your brand and the way you sell.", icon: Layers3, group: "Store" },
-  { title: "Inventory management", description: "Keep stock quantities and availability connected to your order workflow.", icon: PackageCheck, group: "Operations" },
-  { title: "Order management", description: "Review orders and follow their progress from a central merchant workspace.", icon: Truck, group: "Operations" },
-  { title: "Payment options", description: "Configure supported payment providers for the checkout experience.", icon: CreditCard, group: "Operations" },
-  { title: "Customer management", description: "Keep customer information and order relationships organised.", icon: Users, group: "Operations" },
-  { title: "Discounts and coupons", description: "Set up promotional offers and coupon-based incentives for customers.", icon: Percent, group: "Growth" },
-  { title: "Business insights", description: "Review commerce activity and performance signals to understand what is happening in your store.", icon: Activity, group: "Growth" },
-  { title: "AI assistance", description: "Use AI-assisted workflows where available to help with day-to-day commerce tasks.", icon: Bot, group: "Growth" },
-  { title: "Integrations", description: "Connect supported services and extend the workflows around your commerce operations.", icon: PlugZap, group: "Growth" },
-  { title: "Customer engagement", description: "Support customer conversations, reviews and follow-up journeys from your commerce workflow.", icon: HeartHandshake, group: "Growth" },
-  { title: "Domains", description: "Connect a domain to give your storefront a distinct web address.", icon: Globe2, group: "Store" },
-  { title: "Email and notifications", description: "Keep important order and customer communications moving through supported delivery channels.", icon: Mail, group: "Operations" },
+  { title: "Branded online storefront", description: "Create a customer-facing store with product pages and a shopping journey shaped around your brand.", icon: ShoppingBag, group: "Store" },
+  { title: "Store pages and navigation", description: "Organise key storefront pages, navigation and homepage sections for the experience you want customers to see.", icon: Layers3, group: "Store" },
+  { title: "Product catalogue", description: "Manage product information, categories, images and the details customers need before they buy.", icon: Boxes, group: "Store" },
+  { title: "Product variants and bundles", description: "Organise product options and bundle-style offers within your catalogue.", icon: SlidersHorizontal, group: "Store" },
+  { title: "Collections", description: "Group products into collections to make browsing your store easier.", icon: PackageCheck, group: "Store" },
+  { title: "Bulk catalogue import", description: "Use CSV-based bulk workflows to help move product data into your catalogue.", icon: Upload, group: "Setup" },
+  { title: "Inventory workflows", description: "Keep stock information connected to the products and order activity managed in your workspace.", icon: PackageCheck, group: "Operations" },
+  { title: "Order management", description: "Review customer orders and manage the operational work that follows a purchase.", icon: Truck, group: "Operations" },
+  { title: "Payment provider configuration", description: "Configure supported payment providers using your own merchant credentials. Live activation depends on provider checks and verification.", icon: CreditCard, group: "Operations" },
+  { title: "Merchant workspace and onboarding", description: "Get your merchant workspace set up with the ZAREF team. Access is currently provisioned rather than opened through instant public signup.", icon: Store, group: "Setup" },
 ];
 
-export const featureGroups = ["All", "Store", "Operations", "Growth"] as const;
+export const featureGroups = ["All", "Store", "Operations", "Setup"] as const;
 export type FeatureGroup = (typeof featureGroups)[number];
