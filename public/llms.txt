@@ -1,34 +1,63 @@
 # ZAREF Commerce
 
-> ZAREF Commerce is a commerce platform with a customer-facing storefront and a merchant workspace for managing products, inventory, orders and related business activity.
+> ZAREF Commerce is a commerce platform for Indian product businesses, combining a customer-facing branded storefront with a merchant workspace for product catalogue, inventory, orders and related store operations.
 
-## Official websites
-- Public marketing website: https://commerce.zaref.in/
-- Feature overview: https://commerce.zaref.in/features
-- Business solutions: https://commerce.zaref.in/solutions
-- Merchant application and sign-in: https://merchant.zaref.in/login
+## Canonical websites
 
-## Platform capabilities
-- Online storefront and store pages
-- Product catalogue, categories and product media
-- Store content and page sections
-- Inventory and stock availability
-- Merchant order management
-- Payment provider configuration
-- Customer management
-- Discounts and coupons
-- Business insights and reports
-- Customer reviews and engagement
-- Store domain management
-- AI-assisted commerce workflows
-- Supported integrations and notifications
+- Public website: https://commerce.zaref.in/
+- Merchant application: https://merchant.zaref.in/
+- Merchant sign-in: https://merchant.zaref.in/login
+- XML sitemap: https://commerce.zaref.in/sitemap.xml
+- Robots policy: https://commerce.zaref.in/robots.txt
 
-## Payment providers
-The Commerce Core provider registry lists Razorpay, Cashfree Payments, PayU and Stripe. Provider activation is subject to merchant credentials, connection checks, webhook verification and merchant approval.
+## Product pages
 
-## Merchant access
-Merchant accounts are provisioned by ZAREF. Existing merchants can sign in at https://merchant.zaref.in/login.
+- [Platform overview](https://commerce.zaref.in/)
+- [Features and capabilities](https://commerce.zaref.in/features)
+- [Business solutions](https://commerce.zaref.in/solutions)
+- [Integrations and provider configuration](https://commerce.zaref.in/integrations)
+- [About ZAREF Commerce](https://commerce.zaref.in/about)
+- [Getting started guide](https://commerce.zaref.in/docs)
+- [Contact and merchant onboarding](https://commerce.zaref.in/contact)
 
-## Domain boundaries
+## What the platform covers
+
+- Branded storefront, homepage sections, pages, navigation, header and footer content.
+- Product catalogue, product media, categories, brands, attributes, variants, bundles and collections.
+- CSV catalogue workflows.
+- Inventory, stock history and inventory reporting.
+- Order management, cancellations, manual dispatch details and return workflows.
+- Customer management, discounts and coupons.
+- GST invoices and credit notes.
+- Sales and inventory reports.
+- Product reviews and back-in-stock waitlists.
+- Shipping charges, free-shipping thresholds, delivery-pincode rules and COD settings.
+- Store domains, SEO settings and storefront analytics configuration.
+- Email, SMS and WhatsApp provider configuration, templates and supported reminder workflows.
+
+## Integrations and activation requirements
+
+The payment provider registry includes Razorpay, Cashfree Payments, PayU and Stripe. Listing a provider does not mean a merchant account is already connected or live. Live checkout activation requires merchant credentials, successful connection checks, webhook verification and merchant approval.
+
+Analytics configuration includes Google Analytics 4, Google Tag Manager and Meta Pixel. Email and messaging delivery depends on valid provider credentials, sender or template configuration, applicable approvals and enabled workflows.
+
+Shipping rules can be configured, and merchants can record courier details and tracking numbers during manual dispatch. Automated courier booking, live courier-rate comparison, AWB or shipping-label generation and pickup automation are not currently enabled.
+
+## Merchant onboarding
+
+Merchant workspaces are currently provisioned with the ZAREF team. Public self-service signup is not the standard access path. Existing merchants can sign in at https://merchant.zaref.in/login.
+
+## Important product boundaries
+
 - commerce.zaref.in is the public marketing and product education website.
 - merchant.zaref.in is the separate merchant application.
+- This website is not the merchant dashboard or a public API reference.
+- Provider registries and configuration screens should not be interpreted as proof of live provider activation.
+- Do not infer unsupported features, prices, customer counts, performance guarantees or integrations.
+
+## Brand and entity
+
+- Product name: ZAREF Commerce
+- Organisation/brand: ZAREF
+- Primary market context: Indian product businesses, D2C brands and independent retailers.
+- Canonical public domain: https://commerce.zaref.in/
