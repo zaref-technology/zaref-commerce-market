@@ -50,7 +50,7 @@ export default function SolutionsPage() {
             <p className="text-xs font-bold uppercase tracking-[.18em] text-blue-700">Solutions</p>
             <h1 className="mt-5 max-w-3xl text-4xl font-semibold leading-[1.04] tracking-[-.065em] text-[#07152d] sm:text-6xl">Commerce should fit the way your business works.</h1>
             <p className="mt-7 max-w-2xl text-base leading-8 text-slate-600">Whether you are taking your first products online or organising a growing operation, start with the tools that help you run your store and serve your customers.</p>
-            <Link href="https://merchant.zaref.in/login" className="mt-9 inline-flex h-12 items-center gap-2 rounded-full bg-blue-700 px-6 text-sm font-semibold text-white hover:bg-blue-800">Explore ZAREF Commerce <ArrowUpRight size={16}/></Link>
+            <Link href="https://merchant.zaref.in/login" className="mt-9 inline-flex h-12 items-center gap-2 rounded-full bg-blue-700 px-6 text-sm font-semibold text-white hover:bg-blue-800">Merchant login <ArrowUpRight size={16}/></Link>
           </div>
         </section>
         <section className="bg-white py-20 sm:py-24">
