@@ -2,9 +2,12 @@ import { commerceFeatures } from "@/data/features";
 
 export function FeatureCatalog() {
   const groups = [
-    { key: "Store", title: "Build a storefront that represents your brand", intro: "Set up the customer-facing experience and organise the products people come to buy." },
-    { key: "Operations", title: "Keep day-to-day store work organised", intro: "Manage inventory, orders and payment configuration from your merchant workspace." },
-    { key: "Setup", title: "Get your store ready to operate", intro: "Use catalogue import workflows and work with the ZAREF team to get merchant access and setup in place." },
+    { key: "Storefront", title: "Create the customer-facing store", intro: "Shape the pages, navigation and product experience customers see when they visit your brand online." },
+    { key: "Catalog", title: "Keep your product range organised", intro: "Manage product information, variants, bundles, collections and the data behind your catalogue." },
+    { key: "Operations", title: "Manage the work after a customer orders", intro: "Keep stock, orders, customers, discounts, returns and order documents in one merchant workspace." },
+    { key: "Checkout", title: "Configure how customers pay and receive orders", intro: "Set delivery rules and configure supported payment providers, with verification required before live payment activation." },
+    { key: "Connections", title: "Connect the services your store uses", intro: "Configure analytics, email and messaging providers. Availability depends on provider credentials, approvals and plan access." },
+    { key: "Setup", title: "Get your store ready", intro: "Use catalogue import workflows and work with the ZAREF team to provision your merchant workspace." },
   ] as const;
 
   return (
