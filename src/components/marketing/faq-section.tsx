@@ -14,7 +14,7 @@ export function FaqSection() {
           <p className="text-xs font-bold uppercase tracking-[.18em] text-blue-700">Questions, answered</p>
           <h2 className="mt-5 text-3xl font-semibold leading-tight tracking-[-.055em] text-[#07152d] sm:text-[40px]">A few things worth knowing.</h2>
           <p className="mt-5 text-sm leading-7 text-slate-600">Need to know more about the platform or your merchant account? Get in touch with our team.</p>
-          <a href="mailto:hello@zaref.in" className="mt-6 inline-flex text-sm font-semibold text-blue-700 hover:text-blue-800">Contact the team <span aria-hidden="true" className="ml-2">→</span></a>
+          <a href="https://merchant.zaref.in/login" className="mt-6 inline-flex text-sm font-semibold text-blue-700 hover:text-blue-800">Merchant access <span aria-hidden="true" className="ml-2">→</span></a>
         </div>
         <div className="divide-y divide-slate-200 border-y border-slate-200">
           {faqs.map((faq) => (
