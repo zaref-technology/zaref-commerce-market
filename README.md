@@ -4,7 +4,7 @@ The public marketing and discovery website for ZAREF Commerce.
 
 ## Domain boundaries
 - `commerce.zaref.in`: Public marketing pages, SEO content, product education and future free tools.
-- `merchant.zaref.in`: Separate merchant application. Login and account CTAs redirect to this application.
+- `merchant.zaref.in`: Separate merchant application. Login and account CTAs redirect to this application. Merchant accounts are provisioned by ZAREF; the public site does not advertise self-service signup.
 - Commerce Core remains a separate API backend. This repository does not contain merchant authentication, dashboard features or commerce business logic.
 
 ## Stack
