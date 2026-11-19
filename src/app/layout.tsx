@@ -28,11 +28,13 @@ export const metadata: Metadata = {
     title: "ZAREF Commerce | A clearer way to run commerce",
     description: siteConfig.description,
     url: siteConfig.url,
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "ZAREF Commerce — a clearer way to run commerce" }]
   },
   twitter: {
     card: "summary_large_image",
     title: "ZAREF Commerce",
     description: siteConfig.description,
+    images: ["/opengraph-image"],
   },
   robots: { index: true, follow: true },
 };
