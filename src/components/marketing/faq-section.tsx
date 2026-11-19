@@ -1,9 +1,10 @@
 const faqs = [
-  { question: "What is ZAREF Commerce?", answer: "ZAREF Commerce is a commerce platform with a customer-facing storefront and a merchant workspace for managing products, inventory, orders and related business activity." },
-  { question: "Can I manage products and inventory?", answer: "The merchant workspace includes product catalogue and inventory workflows. The available actions depend on your account setup and enabled capabilities." },
-  { question: "Which payment providers are available?", answer: "The platform's payment provider registry includes Razorpay, Cashfree Payments, PayU and Stripe. Activating a provider requires the appropriate merchant credentials and verification." },
-  { question: "Can I use my own domain?", answer: "Domain connection and store-domain management are part of the platform. Your domain must be configured and verified before it can serve your storefront." },
-  { question: "How do I get merchant access?", answer: "Merchant accounts are currently created by ZAREF. If you already have an account, use the merchant sign-in page at merchant.zaref.in/login." },
+  { question: "What is ZAREF Commerce?", answer: "ZAREF Commerce is commerce infrastructure for growing product businesses. It combines a branded online storefront with a merchant workspace for catalogue, inventory and order workflows." },
+  { question: "Who is ZAREF Commerce designed for?", answer: "It is focused on Indian product businesses, including growing D2C brands, independent retailers and sellers moving towards a more organised online store. It is not limited to one product category." },
+  { question: "Can I manage product variants, bundles and collections?", answer: "The product catalogue supports product organisation workflows including variants, bundles and collections. Bulk CSV workflows are also available for catalogue operations." },
+  { question: "Which payment providers can I connect?", answer: "The provider registry includes Razorpay, Cashfree Payments, PayU and Stripe. Live use depends on merchant credentials, provider-side checks and successful verification. Availability should be confirmed during onboarding." },
+  { question: "Can I create an account instantly?", answer: "Not currently. Merchant workspaces are provisioned by the ZAREF team. Get in touch with the team to discuss your store and onboarding; existing merchants can sign in through the merchant application." },
+  { question: "Does ZAREF include native WhatsApp or AI automation today?", answer: "WhatsApp, social-channel automation and AI-assisted workflows are areas being explored, but they should not be treated as generally available native features today. Current capabilities are described on the Features page." },
 ];
 
 export function FaqSection() {
@@ -12,9 +13,9 @@ export function FaqSection() {
       <div className="mx-auto grid max-w-[1240px] gap-12 px-5 sm:px-8 lg:grid-cols-[.8fr_1.2fr]">
         <div className="max-w-md">
           <p className="text-xs font-bold uppercase tracking-[.18em] text-blue-700">Questions, answered</p>
-          <h2 className="mt-5 text-3xl font-semibold leading-tight tracking-[-.055em] text-[#07152d] sm:text-[40px]">A few things worth knowing.</h2>
-          <p className="mt-5 text-sm leading-7 text-slate-600">Merchant accounts are provisioned by ZAREF. Existing merchants can access their workspace through the secure sign-in page.</p>
-          <a href="https://merchant.zaref.in/login" className="mt-6 inline-flex text-sm font-semibold text-blue-700 hover:text-blue-800">Merchant sign in <span aria-hidden="true" className="ml-2">→</span></a>
+          <h2 className="mt-5 text-3xl font-semibold leading-tight tracking-[-.055em] text-[#07152d] sm:text-[40px]">Know what is available before you get started.</h2>
+          <p className="mt-5 text-sm leading-7 text-slate-600">We want you to understand the current product, onboarding process and provider requirements clearly.</p>
+          <a href="https://merchant.zaref.in/login" className="mt-6 inline-flex text-sm font-semibold text-blue-700 hover:text-blue-800">Existing merchant sign in <span aria-hidden="true" className="ml-2">→</span></a>
         </div>
         <div className="divide-y divide-slate-200 border-y border-slate-200">
           {faqs.map((faq) => (
