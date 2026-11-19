@@ -15,8 +15,8 @@ export function SiteHeader() {
           {primaryNavigation.map((item) => <Link key={item.href} href={item.href} className="text-[13px] font-medium text-slate-600 transition-colors hover:text-blue-700">{item.label}</Link>)}
         </nav>
         <div className="hidden items-center gap-5 lg:flex">
-          <Link href="https://merchant.zaref.in/login" className="text-[13px] font-semibold text-slate-700 transition-colors hover:text-blue-700">Merchant login</Link>
-          <Link href="https://merchant.zaref.in/login" className="inline-flex h-11 items-center gap-2 rounded-full bg-blue-700 px-5 text-[13px] font-semibold text-white shadow-[0_8px_20px_rgba(29,78,216,.18)] transition-all hover:-translate-y-0.5 hover:bg-blue-800">Open merchant app <ArrowUpRight size={15}/></Link>
+          
+          <Link href="https://merchant.zaref.in/login" className="inline-flex h-11 items-center gap-2 rounded-full bg-blue-700 px-5 text-[13px] font-semibold text-white shadow-[0_8px_20px_rgba(29,78,216,.18)] transition-all hover:-translate-y-0.5 hover:bg-blue-800">Merchant login <ArrowUpRight size={15}/></Link>
         </div>
         <button type="button" aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"} aria-expanded={menuOpen} onClick={() => setMenuOpen((open) => !open)} className="grid size-10 place-items-center rounded-full border border-slate-200 text-slate-700 lg:hidden">
           {menuOpen ? <X size={19}/> : <Menu size={19}/>}
