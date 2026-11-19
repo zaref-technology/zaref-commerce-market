@@ -10,6 +10,6 @@ export const siteConfig = {
 export const primaryNavigation = [
   { label: "Platform", href: "/#platform" },
   { label: "Features", href: "/features" },
-  { label: "Solutions", href: "/#solutions" },
+  { label: "Solutions", href: "/solutions" },
   { label: "Contact", href: "/#contact" },
 ] as const;
