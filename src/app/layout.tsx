@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import type { ReactNode } from "react";
 import { Geist, Geist_Mono } from "next/font/google";
 import { siteConfig } from "@/config/site";
 import {
@@ -48,7 +49,7 @@ const structuredData = [
   softwareApplicationJsonLd,
 ];
 
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
   return (
     <html lang="en" className={geist.variable + " " + geistMono.variable}>
       <body className="min-h-screen bg-white font-sans text-slate-900 antialiased">
