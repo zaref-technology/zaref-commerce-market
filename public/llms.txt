@@ -1,0 +1,34 @@
+# ZAREF Commerce
+
+> ZAREF Commerce is a commerce platform with a customer-facing storefront and a merchant workspace for managing products, inventory, orders and related business activity.
+
+## Official websites
+- Public marketing website: https://commerce.zaref.in/
+- Feature overview: https://commerce.zaref.in/features
+- Business solutions: https://commerce.zaref.in/solutions
+- Merchant application and sign-in: https://merchant.zaref.in/login
+
+## Platform capabilities
+- Online storefront and store pages
+- Product catalogue, categories and product media
+- Store content and page sections
+- Inventory and stock availability
+- Merchant order management
+- Payment provider configuration
+- Customer management
+- Discounts and coupons
+- Business insights and reports
+- Customer reviews and engagement
+- Store domain management
+- AI-assisted commerce workflows
+- Supported integrations and notifications
+
+## Payment providers
+The Commerce Core provider registry lists Razorpay, Cashfree Payments, PayU and Stripe. Provider activation is subject to merchant credentials, connection checks, webhook verification and merchant approval.
+
+## Merchant access
+Merchant accounts are provisioned by ZAREF. Existing merchants can sign in at https://merchant.zaref.in/login.
+
+## Domain boundaries
+- commerce.zaref.in is the public marketing and product education website.
+- merchant.zaref.in is the separate merchant application.
