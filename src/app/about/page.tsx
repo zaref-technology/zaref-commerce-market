@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   title: "About ZAREF Commerce",
   description: "Learn about ZAREF Commerce and its approach to bringing branded storefronts and practical merchant operations together.",
   alternates: { canonical: "/about" },
-  openGraph: { title: "About ZAREF Commerce", description: "A practical commerce workspace for growing product businesses.", url: siteConfig.url + "/about" },
+  openGraph: { images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "About ZAREF Commerce" }], title: "About ZAREF Commerce", description: "A practical commerce workspace for growing product businesses.", url: siteConfig.url + "/about" },
 };
 
 const principles = [
