@@ -13,6 +13,7 @@ export const metadata: Metadata = {
     title: "Commerce Solutions for Growing Businesses | ZAREF Commerce",
     description: "A connected commerce workspace for the different ways businesses sell online.",
     url: siteConfig.url + "/solutions",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "ZAREF Commerce solutions" }]
   },
 };
 

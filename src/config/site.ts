@@ -10,5 +10,8 @@ export const primaryNavigation = [
   { label: "Platform", href: "/#platform" },
   { label: "Features", href: "/features" },
   { label: "Solutions", href: "/solutions" },
-  { label: "Getting started", href: "/#contact" },
+  { label: "Integrations", href: "/integrations" },
+  { label: "Resources", href: "/docs" },
+  { label: "About", href: "/about" },
+  { label: "Contact", href: "/contact" },
 ] as const;

@@ -15,6 +15,7 @@ export const metadata: Metadata = {
     title: "ZAREF Commerce Platform Features",
     description: "Explore the tools that connect your storefront and merchant operations.",
     url: siteConfig.url + "/features",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "ZAREF Commerce platform features" }]
   },
 };
 

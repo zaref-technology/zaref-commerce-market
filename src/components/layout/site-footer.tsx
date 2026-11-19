@@ -3,7 +3,8 @@ import { BrandLockup } from "@/components/brand/brand-lockup";
 import { siteConfig } from "@/config/site";
 
 const groups = [
-  { title: "Platform", links: [{ label: "Overview", href: "/#platform" }, { label: "Features", href: "/features" }, { label: "Solutions", href: "/solutions" }] },
+  { title: "Platform", links: [{ label: "Overview", href: "/#platform" }, { label: "Features", href: "/features" }, { label: "Solutions", href: "/solutions" }, { label: "Integrations", href: "/integrations" }] },
+  { title: "Company", links: [{ label: "About ZAREF", href: "/about" }, { label: "Contact", href: "/contact" }, { label: "Getting started", href: "/docs" }] },
   { title: "Merchant", links: [{ label: "Sign in", href: "https://merchant.zaref.in/login" }] },
 ];
 
@@ -17,7 +18,7 @@ export function SiteFooter() {
             <p className="mt-6 text-sm leading-7 text-slate-400">A connected commerce workspace for your storefront, products and the work behind every order.</p>
             <p className="mt-4 text-xs leading-6 text-slate-500">Merchant accounts are provisioned by ZAREF.</p>
           </div>
-          <div className="grid grid-cols-2 gap-8">
+          <div className="grid grid-cols-2 gap-8 sm:grid-cols-3">
             {groups.map((group) => (
               <div key={group.title}>
                 <h2 className="text-xs font-semibold uppercase tracking-[.16em] text-slate-400">{group.title}</h2>
