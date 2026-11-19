@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   title: "Integrations and Connections",
   description: "Explore payment, analytics, email and messaging provider configuration available in ZAREF Commerce, including activation requirements.",
   alternates: { canonical: "/integrations" },
-  openGraph: { title: "ZAREF Commerce Integrations", description: "Understand supported provider configuration and activation requirements.", url: siteConfig.url + "/integrations" },
+  openGraph: { images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "ZAREF Commerce integrations" }], title: "ZAREF Commerce Integrations", description: "Understand supported provider configuration and activation requirements.", url: siteConfig.url + "/integrations" },
 };
 
 const groups = [
