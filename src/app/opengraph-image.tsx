@@ -1,12 +1,15 @@
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
 import { ImageResponse } from "next/og";
-import logo from "../../public/brand/zaref-logo-light.png";
-
-export const runtime = "edge";
-export const alt = "ZAREF Commerce — commerce infrastructure for growing product businesses";
+export const alt = "ZAREF Commerce — your brand’s online store, and every order behind it";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
-export default function OpenGraphImage() {
+const stages = ["Placed", "Packed", "Dispatched", "Delivered"];
+
+export default async function OpenGraphImage() {
+  // The image renderer needs the logo's bytes (or an absolute address), not a path on this site.
+  const logo = `data:image/png;base64,${(await readFile(join(process.cwd(), "public/brand/zaref-logo-light.png"))).toString("base64")}`;
   return new ImageResponse(
     (
       <div
@@ -16,28 +19,27 @@ export default function OpenGraphImage() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          padding: "64px 76px",
-          color: "#ffffff",
-          background: "linear-gradient(125deg, #06142c 0%, #0b2450 58%, #123e83 100%)",
+          padding: "64px 72px",
+          color: "#ededed",
+          background: "#000000",
           fontFamily: "Arial, sans-serif",
-          position: "relative",
-          overflow: "hidden",
         }}
       >
-        <div style={{ position: "absolute", right: -130, top: -230, width: 650, height: 650, border: "1px solid rgba(147,197,253,.22)", borderRadius: 400, display: "flex" }} />
-        <div style={{ position: "absolute", right: 5, top: -100, width: 450, height: 450, border: "1px solid rgba(147,197,253,.18)", borderRadius: 300, display: "flex" }} />
-        <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
-          <img src={logo.src} width="250" height="64" style={{ objectFit: "contain" }} />
-          <div style={{ fontSize: 18, letterSpacing: 4, color: "#bfdbfe", fontWeight: 600 }}>COMMERCE</div>
+        <img src={logo} alt="ZAREF Commerce" width={230} height={70} />
+        <div style={{ display: "flex", flexDirection: "column", gap: 24, maxWidth: 900 }}>
+          <div style={{ fontSize: 66, lineHeight: 1.06, letterSpacing: -2, color: "#ffffff" }}>Your brand’s online store, and every order behind it</div>
+          <div style={{ fontSize: 26, lineHeight: 1.4, color: "#a3a3a3" }}>Storefront, catalogue, stock, GST invoices and cash on delivery for Indian product businesses.</div>
         </div>
-        <div style={{ display: "flex", flexDirection: "column", maxWidth: 930, gap: 22 }}>
-          <div style={{ fontSize: 19, letterSpacing: 5, color: "#93c5fd", fontWeight: 700 }}>COMMERCE INFRASTRUCTURE</div>
-          <div style={{ fontSize: 68, lineHeight: 1.06, letterSpacing: -3, fontWeight: 700 }}>Your storefront.<br />Your operations.<br /><span style={{ color: "#93c5fd" }}>One connected workspace.</span></div>
-          <div style={{ fontSize: 25, color: "#dbeafe", lineHeight: 1.4 }}>Built for growing Indian product businesses.</div>
-        </div>
-        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", borderTop: "1px solid rgba(255,255,255,.2)", paddingTop: 22, fontSize: 18, color: "#bfdbfe" }}>
-          <span>Storefront · Catalogue · Inventory · Orders</span>
-          <span>commerce.zaref.in</span>
+        <div style={{ display: "flex", alignItems: "flex-end", justifyContent: "space-between" }}>
+          <div style={{ display: "flex", gap: 10 }}>
+            {stages.map((stage, index) => (
+              <div key={stage} style={{ display: "flex", flexDirection: "column", gap: 10, width: 130 }}>
+                <div style={{ height: 6, borderRadius: 3, background: index <= 1 ? "#6fa0ff" : "#262626", display: "flex" }} />
+                <div style={{ fontSize: 17, color: index === 1 ? "#ededed" : "#8a8a8a" }}>{stage}</div>
+              </div>
+            ))}
+          </div>
+          <div style={{ fontSize: 20, color: "#8a8a8a" }}>A product by ZAREF · commerce.zaref.in</div>
         </div>
       </div>
     ),

@@ -20,6 +20,9 @@ export const metadata: Metadata = {
   },
   description: siteConfig.description,
   applicationName: siteConfig.name,
+  authors: [{ name: siteConfig.company.name, url: siteConfig.company.url }],
+  creator: siteConfig.company.name,
+  publisher: siteConfig.company.name,
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
@@ -40,10 +43,13 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#ffffff",
+  themeColor: "#000000",
   width: "device-width",
   initialScale: 1,
 };
+
+/** Applies the visitor's saved theme before the first paint (black is the default). The key matches ThemeToggle. */
+const themeScript = `try{if(localStorage.getItem("zaref-theme")==="light")document.documentElement.dataset.theme="light"}catch(e){}`;
 
 const structuredData = [
   organizationJsonLd,
@@ -53,8 +59,12 @@ const structuredData = [
 
 export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
   return (
-    <html lang="en" className={geist.variable + " " + geistMono.variable}>
-      <body className="min-h-screen bg-white font-sans text-slate-900 antialiased">
+    // The theme is set on <html> by the script below before anything is painted, so React may find it already changed.
+    <html lang="en" className={geist.variable + " " + geistMono.variable} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
+      <body className="min-h-screen bg-page font-sans text-ink antialiased">
         {children}
         <script
           type="application/ld+json"
