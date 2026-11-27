@@ -3,35 +3,55 @@ import { BrandLockup } from "@/components/brand/brand-lockup";
 import { siteConfig } from "@/config/site";
 
 const groups = [
-  { title: "Platform", links: [{ label: "Overview", href: "/#platform" }, { label: "Features", href: "/features" }, { label: "Solutions", href: "/solutions" }, { label: "Integrations", href: "/integrations" }] },
-  { title: "Company", links: [{ label: "About ZAREF", href: "/about" }, { label: "Contact", href: "/contact" }, { label: "Getting started", href: "/docs" }] },
-  { title: "Merchant", links: [{ label: "Sign in", href: "https://merchant.zaref.in/login" }] },
+  { title: "Platform", links: [{ label: "Overview", href: "/#platform" }, { label: "Features", href: "/features" }, { label: "Solutions", href: "/solutions" }, { label: "Integrations", href: "/integrations" }, { label: "Pricing", href: "/pricing" }] },
+  { title: "Company", links: [{ label: "About", href: "/about" }, { label: "Contact", href: "/contact" }, { label: "Getting started", href: "/docs" }, { label: "ZAREF", href: siteConfig.company.url }] },
+  { title: "Merchants", links: [{ label: "Merchant login", href: siteConfig.merchantLoginUrl }] },
 ];
 
 export function SiteFooter() {
   return (
-    <footer className="border-t border-slate-200 bg-[#07152d] text-white">
-      <div className="mx-auto max-w-[1240px] px-5 pb-8 pt-16 sm:px-8">
-        <div className="grid gap-12 border-b border-white/10 pb-14 md:grid-cols-[1.5fr_1fr]">
-          <div className="max-w-sm">
+    <footer className="border-t border-night-line bg-night text-night-ink">
+      <div className="mx-auto max-w-310 px-4 pb-8 pt-16 sm:px-8">
+        <div className="grid gap-12 border-b border-night-line pb-12 md:grid-cols-12">
+          <div className="md:col-span-5">
             <BrandLockup inverse />
-            <p className="mt-6 text-sm leading-7 text-slate-400">A connected commerce workspace for your storefront, products and the work behind every order.</p>
-            <p className="mt-4 text-xs leading-6 text-slate-500">Merchant accounts are provisioned by ZAREF.</p>
+            <p className="mt-6 max-w-sm text-sm leading-6 text-night-ink-2">A branded storefront and one merchant workspace for the catalogue, stock and every order behind it.</p>
+            <p className="mt-4 text-sm text-night-ink-2">
+              A product by{" "}
+              <a href={siteConfig.company.url} target="_blank" rel="noopener" className="font-medium text-night-ink underline decoration-night-ink-3 underline-offset-4 transition-colors duration-150 hover:decoration-night-ink">
+                {siteConfig.company.name}
+              </a>
+            </p>
+            <ul className="mt-6 space-y-2 text-sm">
+              <li><a href={`mailto:${siteConfig.contact.email}`} className="text-night-ink-2 transition-colors duration-150 hover:text-night-ink">{siteConfig.contact.email}</a></li>
+              <li><a href={`tel:${siteConfig.contact.phone}`} className="text-night-ink-2 transition-colors duration-150 hover:text-night-ink">{siteConfig.contact.phoneDisplay}</a></li>
+            </ul>
+            <ul className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+              {siteConfig.contact.social.map((link) => (
+                <li key={link.label}>
+                  <a href={link.href} target="_blank" rel="noopener noreferrer" className="text-night-ink-2 transition-colors duration-150 hover:text-night-ink">{link.label}</a>
+                </li>
+              ))}
+            </ul>
           </div>
-          <div className="grid grid-cols-2 gap-8 sm:grid-cols-3">
+          <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 md:col-span-7">
             {groups.map((group) => (
               <div key={group.title}>
-                <h2 className="text-xs font-semibold uppercase tracking-[.16em] text-slate-400">{group.title}</h2>
-                <ul className="mt-5 space-y-3">
-                  {group.links.map((link) => <li key={link.label}><Link href={link.href} className="text-sm text-slate-300 transition-colors hover:text-white">{link.label}</Link></li>)}
+                <h2 className="text-sm font-medium text-night-ink">{group.title}</h2>
+                <ul className="mt-4 space-y-3">
+                  {group.links.map((link) => (
+                    <li key={link.label}>
+                      <Link href={link.href} className="text-sm text-night-ink-2 transition-colors duration-150 hover:text-night-ink">{link.label}</Link>
+                    </li>
+                  ))}
                 </ul>
               </div>
             ))}
           </div>
         </div>
-        <div className="flex flex-col gap-3 pt-6 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} {siteConfig.name}. All rights reserved.</p>
-          <p>commerce.zaref.in</p>
+        <div className="flex flex-col gap-2 pt-6 font-mono text-xs text-night-ink-3 sm:flex-row sm:items-center sm:justify-between">
+          <p>© {new Date().getFullYear()} {siteConfig.company.name}. {siteConfig.name} is a product by {siteConfig.company.name}.</p>
+          <p>Made for Indian product businesses</p>
         </div>
       </div>
     </footer>

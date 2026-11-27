@@ -1,14 +1,18 @@
 import Link from "next/link";
-import { ArrowLeft } from "lucide-react";
+import { BrandLockup } from "@/components/brand/brand-lockup";
+import { OrderTrack } from "@/components/marketing/order-track";
+import { buttonVariants } from "@/components/ui/button";
 
 export default function NotFound() {
   return (
-    <main className="grid min-h-screen place-items-center bg-[#f7faff] px-6">
-      <div className="max-w-md text-center">
-        <p className="text-xs font-bold uppercase tracking-[.2em] text-blue-700">404 · Page not found</p>
-        <h1 className="mt-5 text-4xl font-semibold tracking-tight text-[#07152d]">This page has moved on.</h1>
-        <p className="mt-4 text-sm leading-7 text-slate-600">The page you are looking for may have moved or is no longer available.</p>
-        <Link href="/" className="mt-8 inline-flex h-11 items-center gap-2 rounded-full bg-blue-700 px-5 text-sm font-semibold text-white hover:bg-blue-800"><ArrowLeft size={15}/> Back to home</Link>
+    <main className="grid min-h-screen place-items-center bg-page px-4">
+      <div className="w-full max-w-md">
+        <BrandLockup compact />
+        <p className="mt-12 font-mono text-sm text-ink-3">404</p>
+        <h1 className="mt-3 text-4xl font-medium tracking-[-.025em] text-ink">This page did not arrive</h1>
+        <p className="mt-4 text-[15px] leading-7 text-ink-2">The page you are looking for may have moved or is no longer available.</p>
+        <OrderTrack current={2} className="mt-8 max-w-xs" />
+        <Link href="/" className={buttonVariants({ className: "mt-10" })}>Back to home</Link>
       </div>
     </main>
   );

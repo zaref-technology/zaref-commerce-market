@@ -2,9 +2,12 @@
 
 > ZAREF Commerce is a commerce platform for Indian product businesses, combining a customer-facing branded storefront with a merchant workspace for product catalogue, inventory, orders and related store operations.
 
+ZAREF Commerce is a product by ZAREF (https://www.zaref.in), a software company that builds custom software, web and mobile applications and business systems.
+
 ## Canonical websites
 
 - Public website: https://commerce.zaref.in/
+- Company website (ZAREF): https://www.zaref.in/
 - Merchant application: https://merchant.zaref.in/
 - Merchant sign-in: https://merchant.zaref.in/login
 - XML sitemap: https://commerce.zaref.in/sitemap.xml
@@ -16,6 +19,7 @@
 - [Features and capabilities](https://commerce.zaref.in/features)
 - [Business solutions](https://commerce.zaref.in/solutions)
 - [Integrations and provider configuration](https://commerce.zaref.in/integrations)
+- [Pricing](https://commerce.zaref.in/pricing)
 - [About ZAREF Commerce](https://commerce.zaref.in/about)
 - [Getting started guide](https://commerce.zaref.in/docs)
 - [Contact and merchant onboarding](https://commerce.zaref.in/contact)
@@ -26,22 +30,27 @@
 - Product catalogue, product media, categories, brands, attributes, variants, bundles and collections.
 - CSV catalogue workflows.
 - Inventory, stock history and inventory reporting.
-- Order management, cancellations, manual dispatch details and return workflows.
+- Order management, cancellations, courier booking through Shiprocket, Delhivery and iThink Logistics, and return workflows.
 - Customer management, discounts and coupons.
 - GST invoices and credit notes.
 - Sales and inventory reports.
 - Product reviews and back-in-stock waitlists.
+- A storefront assistant that answers buyer questions from the store's own product information, and the buyer chats it handles.
+- A workspace assistant that drafts items such as discount codes or a refund policy for the merchant to confirm.
+- Search insights showing what buyers looked for and did not find.
+- Team members with roles.
 - Shipping charges, free-shipping thresholds, delivery-pincode rules and COD settings.
 - Store domains, SEO settings and storefront analytics configuration.
-- Email, SMS and WhatsApp provider configuration, templates and supported reminder workflows.
+- WhatsApp (Meta Cloud API), SMS and email updates to buyers at each order step, COD confirmation, and supported reminder workflows.
+- Sales channels: Google Shopping and Facebook & Instagram Shop.
 
 ## Integrations and activation requirements
 
 The payment provider registry includes Razorpay, Cashfree Payments, PayU and Stripe. Listing a provider does not mean a merchant account is already connected or live. Live checkout activation requires merchant credentials, successful connection checks, webhook verification and merchant approval.
 
-Analytics configuration includes Google Analytics 4, Google Tag Manager and Meta Pixel. Email and messaging delivery depends on valid provider credentials, sender or template configuration, applicable approvals and enabled workflows.
+Analytics configuration includes Google Analytics 4, Google Tag Manager, Meta Pixel and the Meta Conversions API. Email and messaging delivery depends on valid provider credentials, sender or template configuration, applicable approvals and enabled workflows.
 
-Shipping rules can be configured, and merchants can record courier details and tracking numbers during manual dispatch. Automated courier booking, live courier-rate comparison, AWB or shipping-label generation and pickup automation are not currently enabled.
+Shipping rules can be configured. Couriers can be booked through Shiprocket, Delhivery and iThink Logistics using the merchant's own account, with price comparison, labels, pickups and automatic tracking. Blue Dart, DTDC, Xpressbees and Shipway are listed as coming soon. Merchants can also dispatch by hand with a courier name and tracking number.
 
 ## Merchant onboarding
 
