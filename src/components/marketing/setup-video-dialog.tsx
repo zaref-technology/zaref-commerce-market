@@ -2,7 +2,6 @@
 import { Play, X } from "lucide-react";
 import { useRef, useState } from "react";
 import { SETUP_VIDEO } from "@/components/marketing/setup-video";
-import { buttonVariants } from "@/components/ui/button";
 
 /**
  * The hero's "Watch the setup" button and the popup it opens. The native dialog handles focus and Escape;
@@ -20,10 +19,12 @@ export function WatchSetupButton() {
 
   return (
     <>
-      <button type="button" onClick={show} className={buttonVariants({ variant: "secondary", size: "lg" })} aria-haspopup="dialog">
-        <Play size={16} strokeWidth={1.5} aria-hidden="true" />
+      <button type="button" onClick={show} className="group inline-flex h-12 cursor-pointer items-center gap-2.5 text-sm font-medium text-white sm:text-base" aria-haspopup="dialog">
+        <span className="grid size-8 place-items-center rounded-full border border-white/70 transition-colors group-hover:bg-white group-hover:text-black sm:size-10">
+          <Play size={14} className="translate-x-px" fill="currentColor" aria-hidden="true" />
+        </span>
         Watch the setup
-        <span className="font-mono text-xs text-ink-3">{SETUP_VIDEO.length}</span>
+        <span className="hidden text-sm font-normal text-white/80 tabular-nums sm:inline">{SETUP_VIDEO.length}</span>
       </button>
 
       <dialog

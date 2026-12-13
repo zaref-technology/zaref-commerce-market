@@ -2,19 +2,19 @@ import { Check, Minus } from "lucide-react";
 import { FEATURE_LABELS, LIMIT_LABELS, limitValue } from "@/data/plan-labels";
 import type { PublicPlan } from "@/lib/pricing";
 
-/** Every limit and feature side by side, for the plans on sale. Only keys the site has a name for are shown. */
+/** Only compare limits confirmed for every plan. Missing values do not mean zero or unlimited. */
 export function PlanComparison({ plans }: { plans: readonly PublicPlan[] }) {
-  const limitKeys = Object.keys(LIMIT_LABELS).filter((key) => plans.some((plan) => key in plan.limits));
+  const limitKeys = Object.keys(LIMIT_LABELS).filter((key) => plans.every((plan) => key in plan.limits));
   const featureKeys = Object.keys(FEATURE_LABELS).filter((key) => plans.some((plan) => key in plan.features));
   if (limitKeys.length + featureKeys.length === 0) return null;
 
   return (
     <div className="-mx-4 overflow-x-auto px-4 sm:mx-0 sm:px-0">
-      <table className="w-full min-w-[560px] table-fixed border-collapse text-left text-sm">
+      <table className={`w-full table-fixed border-collapse text-left text-sm ${plans.length > 2 ? "min-w-[560px]" : ""}`}>
         <caption className="sr-only">Plan comparison</caption>
         <thead>
           <tr className="border-b border-line-strong">
-            <th scope="col" className="h-12 w-[34%] font-normal text-ink-3">Included</th>
+            <th scope="col" className="h-12 w-1/2 font-normal text-ink-3 sm:w-[34%]">Included</th>
             {plans.map((plan) => <th key={plan.id} scope="col" className="h-12 font-medium text-ink">{plan.name}</th>)}
           </tr>
         </thead>

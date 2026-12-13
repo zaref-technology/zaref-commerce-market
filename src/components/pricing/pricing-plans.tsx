@@ -12,20 +12,31 @@ type Period = "MONTH" | "YEAR";
 
 /** The price a card shows for the chosen period: for a yearly price, also what that comes to each month. */
 function shown(plan: PublicPlan, period: Period) {
-  if (plan.interval === "YEAR") return { headline: plan.price.priceMinor, per: "/year", billed: null, price: plan.price, saving: null };
-  if (period === "YEAR" && plan.yearly) {
-    // What a year comes to each month, to the nearest rupee; the exact yearly amount is shown under it.
-    return { headline: Math.round(plan.yearly.priceMinor / 1200) * 100, per: "/month", billed: plan.yearly.priceMinor, price: plan.yearly, saving: plan.yearly.discountBps };
+  if (plan.interval === "MONTH" && period === "YEAR" && plan.yearly) {
+    return {
+      headline: Math.round(plan.yearly.priceMinor / 12),
+      per: "/month",
+      price: plan.yearly,
+      regularYear: plan.price.priceMinor * 12,
+    };
   }
-  return { headline: plan.price.priceMinor, per: "/month", billed: null, price: plan.price, saving: null };
+  return { headline: plan.price.priceMinor, per: plan.interval === "YEAR" ? "/year" : "/month", price: plan.price, regularYear: null };
 }
 
 function PriceNote({ view, gstBps, className }: { view: ReturnType<typeof shown>; gstBps: number; className?: string }) {
   return (
     <p className={cn("mt-2 text-xs leading-5 text-ink-3", className)}>
-      {view.billed !== null
-        ? <>Billed {rupees(view.billed)} a year{view.saving ? <span className="text-positive">, save {percent(view.saving)}</span> : null}.</>
-        : <>Billed {view.per === "/year" ? "yearly" : "monthly"}.</>}
+      {view.regularYear !== null ? (
+        <span className="flex flex-wrap items-baseline gap-x-2">
+          <span>{rupees(view.price.priceMinor)} billed yearly</span>
+          {view.regularYear > view.price.priceMinor && (
+            <>
+              <s><span className="sr-only">Twelve monthly payments total </span>{rupees(view.regularYear)}</s>
+              <span className="font-medium text-positive">Save {rupees(view.regularYear - view.price.priceMinor)}</span>
+            </>
+          )}
+        </span>
+      ) : <>Billed {view.per === "/year" ? "yearly" : "monthly"}.</>}
       {gstBps > 0 && <> Plus {percent(gstBps)} GST: {rupees(view.price.totalMinor)} in total.</>}
     </p>
   );
@@ -43,7 +54,7 @@ function PlanCard({ plan, period, gstBps }: { plan: PublicPlan; period: Period; 
       {plan.description && <p className="mt-2 min-h-12 text-sm leading-6 text-ink-2">{plan.description}</p>}
 
       <div className="mt-6 flex items-baseline gap-1.5">
-        <span className="text-[2.5rem] font-normal leading-none tracking-[-.03em] text-ink tabular-nums">{rupees(view.headline)}</span>
+        <span className="text-[clamp(2rem,10vw,2.5rem)] font-normal leading-none tracking-[-.03em] text-ink tabular-nums">{rupees(view.headline)}</span>
         <span className="text-sm text-ink-3">{view.per}</span>
       </div>
       <PriceNote view={view} gstBps={gstBps} className="min-h-10" />
