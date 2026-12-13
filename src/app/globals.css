@@ -98,6 +98,16 @@
   :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; border-radius: 4px; }
 }
 
+@keyframes hero-line-in {
+  from { opacity: 0; transform: translateY(0.42em); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.hero-line { display: block; }
+@media (prefers-reduced-motion: no-preference) {
+  .hero-line { animation: hero-line-in 460ms var(--ease-standard) backwards; }
+  .hero-line + .hero-line { animation-delay: 55ms; }
+}
+
 /* Match the poster crop to the film, including when motion is disabled or playback fails. */
 .hero-film {
   background: #141313 url("/video/merchant-desktop.webp") center 30% / cover no-repeat;

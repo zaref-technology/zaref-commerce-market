@@ -7,10 +7,7 @@ import { startAction } from "@/config/site";
 export function HeroSection() {
   return (
     <section aria-labelledby="hero-title" className="relative isolate overflow-hidden bg-night text-white">
-      <div className="hero-copy mx-auto flex min-h-[min(100svh,64rem)] max-w-310 flex-col justify-end px-5 pt-24 pb-[max(3rem,8svh)] sm:px-8 lg:pb-[max(4rem,10svh)]">
-        <h1 id="hero-title" className="rise text-[clamp(2.5rem,11.4vw,5rem)] leading-[0.99] font-medium tracking-[-0.045em] sm:text-[clamp(4rem,7vw,6.5rem)]">
-          Take your brand<br />across India.
-        </h1>
+      <HeroFilm>
         <p className="rise mt-5 max-w-[29rem] text-base leading-[1.5] text-pretty text-white/90 [--i:1] sm:mt-6 sm:text-xl">
           Build your online store and manage payments, GST invoices and shipping in one place.
         </p>
@@ -24,8 +21,7 @@ export function HeroSection() {
           </Link>
           <WatchSetupButton />
         </div>
-      </div>
-      <HeroFilm />
+      </HeroFilm>
     </section>
   );
 }
