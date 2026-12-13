@@ -4,7 +4,7 @@ The public marketing and discovery website for ZAREF Commerce.
 
 ## Domain boundaries
 - `commerce.zaref.in`: Public marketing pages, SEO content, product education and future free tools.
-- `merchant.zaref.in`: Separate merchant application. Login and account CTAs redirect to this application. Merchant accounts are provisioned by ZAREF; the public site does not advertise self-service signup.
+- `merchant.zarefcommerce.in`: Separate merchant application. Login and account CTAs redirect to this application. Merchant accounts are provisioned by ZAREF; the public site does not advertise self-service signup.
 - Commerce Core remains a separate API backend. This repository does not contain merchant authentication, dashboard features or commerce business logic.
 
 ## Stack
@@ -46,3 +46,21 @@ Add hooks, services and stores only when an actual interactive or data-backed fe
 
 ## Product accuracy
 Feature copy is based on the current Commerce Apps and Core development branches. Provider availability and other gated capabilities depend on merchant configuration and verification. Do not publish unverified pricing, customer counts, testimonials, guarantees or unsupported integrations.
+
+## Homepage video
+The 15-second silent loop in `public/video/merchant-*` uses five clips under the [Pexels license](https://www.pexels.com/license/). The people shown are illustrative. Keep each MP4 and its first-frame WebP together when replacing the desktop and portrait edits.
+
+1. [Choosing clothes](https://www.pexels.com/video/fashion-girl-designer-clothes-3917742/)
+2. [Working on a tablet](https://www.pexels.com/video/a-businessman-using-his-tablet-8246440/)
+3. [Working in a fashion studio](https://www.pexels.com/video/a-woman-working-as-a-fashion-designer-8400744/)
+4. [Organising parcels](https://www.pexels.com/video/young-delivery-guy-arranging-cardboard-box-in-the-rack-6170317/)
+5. [Arranging flowers](https://www.pexels.com/video/a-female-florist-arranging-flowers-5399644/)
+
+## Order journey photography
+
+The four photos in `public/order/` illustrate an example order. They are used under the [Pexels license](https://www.pexels.com/license/), which permits commercial website use. The photographers retain copyright. The people pictured do not represent customer endorsements.
+
+- [Placed — Helena Lopes](https://www.pexels.com/photo/young-woman-using-smartphone-on-couch-6957647/)
+- [Packed — Kampus Production](https://www.pexels.com/photo/close-up-of-person-packing-an-order-into-a-cardboard-box-7857523/)
+- [Dispatched — Tima Miroshnichenko](https://www.pexels.com/photo/delivery-man-carrying-a-box-6169584/)
+- [Delivered — Mike Jones](https://www.pexels.com/photo/a-delivery-person-handing-out-a-package-9461230/)

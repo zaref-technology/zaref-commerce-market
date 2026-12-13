@@ -8,8 +8,8 @@ ZAREF Commerce is a product by ZAREF (https://www.zaref.in), a software company 
 
 - Public website: https://commerce.zaref.in/
 - Company website (ZAREF): https://www.zaref.in/
-- Merchant application: https://merchant.zaref.in/
-- Merchant sign-in: https://merchant.zaref.in/login
+- Merchant application: https://merchant.zarefcommerce.in/
+- Merchant sign-in: https://merchant.zarefcommerce.in/login
 - XML sitemap: https://commerce.zaref.in/sitemap.xml
 - Robots policy: https://commerce.zaref.in/robots.txt
 
@@ -54,12 +54,12 @@ Shipping rules can be configured. Couriers can be booked through Shiprocket, Del
 
 ## Merchant onboarding
 
-Merchant workspaces are currently provisioned with the ZAREF team. Public self-service signup is not the standard access path. Existing merchants can sign in at https://merchant.zaref.in/login.
+Merchant workspaces are currently provisioned with the ZAREF team. Public self-service signup is not the standard access path. Existing merchants can sign in at https://merchant.zarefcommerce.in/login.
 
 ## Important product boundaries
 
 - commerce.zaref.in is the public marketing and product education website.
-- merchant.zaref.in is the separate merchant application.
+- merchant.zarefcommerce.in is the separate merchant application.
 - This website is not the merchant dashboard or a public API reference.
 - Provider registries and configuration screens should not be interpreted as proof of live provider activation.
 - Do not infer unsupported features, prices, customer counts, performance guarantees or integrations.

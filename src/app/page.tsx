@@ -13,7 +13,7 @@ import { StoreShowcase } from "@/components/marketing/store-showcase";
 export default function HomePage() {
   return (
     <>
-      <SiteHeader />
+      <SiteHeader overlay />
       <main>
         <HeroSection />
         <PlatformSection />

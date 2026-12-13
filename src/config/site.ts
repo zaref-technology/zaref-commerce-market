@@ -1,10 +1,12 @@
+const merchantUrl = "https://merchant.zarefcommerce.in";
+
 export const siteConfig = {
   name: "ZAREF Commerce",
   description: "Commerce infrastructure for growing Indian product businesses: build a branded storefront and manage product catalogue, inventory and orders from one merchant workspace.",
   url: "https://commerce.zaref.in",
-  merchantUrl: "https://merchant.zaref.in",
-  merchantLoginUrl: "https://merchant.zaref.in/login",
-  merchantSignupUrl: "https://merchant.zaref.in/signup",
+  merchantUrl,
+  merchantLoginUrl: `${merchantUrl}/login`,
+  merchantSignupUrl: `${merchantUrl}/signup`,
   /**
    * The merchant app has a 14-day free trial at /signup that the platform can switch on or off.
    * While it is off, new merchants are set up with the ZAREF team and the site says so.

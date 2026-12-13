@@ -39,7 +39,7 @@ export default function PricingPage() {
           lead={
             <>
               {data.plans.length > 1
-                ? "Every plan includes your branded storefront and the merchant workspace. Plans differ in their limits and features, compared below. Prices are in rupees."
+                ? "Every plan includes your branded storefront and merchant workspace. Choose based on your catalogue size, order volume and team size."
                 : "Your branded storefront and the merchant workspace, with everything below included. Prices are in rupees."}
               {trial && (
                 <span className="mt-4 block text-base text-ink">

@@ -81,7 +81,7 @@ function MenuPanel({ menu, onNavigate }: { menu: NavMenu; onNavigate: () => void
   );
 }
 
-export function SiteHeader() {
+export function SiteHeader({ overlay = false }: { overlay?: boolean }) {
   const pathname = usePathname();
   const header = useRef<HTMLElement>(null);
   const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -90,6 +90,17 @@ export function SiteHeader() {
   const [mobileOpenOn, setMobileOpenOn] = useState<string | null>(null);
   const open = openOn?.path === pathname ? openOn.id : null;
   const mobileOpen = mobileOpenOn === pathname;
+  const [scrolled, setScrolled] = useState(false);
+  const overFilm = overlay && !scrolled && !open && !mobileOpen;
+
+  useEffect(() => {
+    if (!overlay) return;
+    const update = () => setScrolled(window.scrollY > 24);
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    return () => window.removeEventListener("scroll", update);
+  }, [overlay]);
+
   const setOpen = (id: string) => setOpenOn({ id, path: pathname });
 
   const cancelClose = () => { if (closeTimer.current) clearTimeout(closeTimer.current); };
@@ -123,9 +134,17 @@ export function SiteHeader() {
   const active = navigation.find((item) => item.id === open);
 
   return (
-    <header ref={header} onPointerLeave={(event) => event.pointerType === "mouse" && closeSoon()} className="sticky top-0 z-50 border-b border-line bg-page/90 backdrop-blur-md">
+    <header
+      ref={header}
+      onPointerLeave={(event) => event.pointerType === "mouse" && closeSoon()}
+      className={cn(
+        "sticky top-0 z-50 border-b transition-colors duration-200",
+        overlay && "-mb-[65px]",
+        overFilm ? "border-transparent [--ink:#fff] [--ink-2:#f5f5f5] [--raised:#ffffff26]" : "border-line bg-page/90 backdrop-blur-md",
+      )}
+    >
       <div className="mx-auto flex h-16 max-w-310 items-center justify-between gap-6 px-4 sm:px-8">
-        <BrandLockup />
+        <BrandLockup inverse={overFilm} />
         <nav aria-label="Main navigation" className="hidden lg:block">
           <ul className="flex items-center gap-1">
             {navigation.map((item) => (
@@ -160,7 +179,7 @@ export function SiteHeader() {
         <div className="hidden items-center gap-2 lg:flex">
           <ThemeToggle />
           <Link href={siteConfig.merchantLoginUrl} className="rounded-md px-3 py-2 text-sm text-ink-2 transition-colors duration-150 hover:text-ink">Merchant login</Link>
-          <Link href={startAction.href} className={buttonVariants({ size: "sm" })}>{startAction.label}</Link>
+          <Link href={startAction.href} className={cn(buttonVariants({ size: "sm" }), overFilm && "rounded-full bg-white text-black hover:bg-white/90")}>{startAction.label}</Link>
         </div>
         <div className="flex items-center gap-1 lg:hidden">
           <ThemeToggle />
