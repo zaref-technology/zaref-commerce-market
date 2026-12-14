@@ -64,3 +64,17 @@ The four photos in `public/order/` illustrate an example order. They are used un
 - [Packed — Kampus Production](https://www.pexels.com/photo/close-up-of-person-packing-an-order-into-a-cardboard-box-7857523/)
 - [Dispatched — Tima Miroshnichenko](https://www.pexels.com/photo/delivery-man-carrying-a-box-6169584/)
 - [Delivered — Mike Jones](https://www.pexels.com/photo/a-delivery-person-handing-out-a-package-9461230/)
+
+## Why ZAREF Commerce previews
+
+The four WebP files in `public/why/` are edited illustrations based on supplied storefront, payment, catalogue and analytics screenshots. The figures are examples. Keep personal details, browser chrome, order identifiers and payment QR codes out of replacement assets.
+
+## Homepage feature cards
+
+The photos in `public/features/` are from Pexels and use the [Pexels license](https://www.pexels.com/license/). The domain, stock, payment, discount and visitor figures are examples.
+
+- [Storefront](https://images.pexels.com/photos/8484138/pexels-photo-8484138.jpeg)
+- [Catalogue and stock](https://images.pexels.com/photos/4484151/pexels-photo-4484151.jpeg)
+- [Orders and checkout](https://images.pexels.com/photos/7620904/pexels-photo-7620904.jpeg)
+- [Customers](https://images.pexels.com/photos/3932728/pexels-photo-3932728.jpeg)
+- [Reports and team](https://images.pexels.com/photos/5410067/pexels-photo-5410067.jpeg)

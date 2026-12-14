@@ -155,10 +155,56 @@
 }
 .rise { animation: rise 480ms var(--ease-standard) both; animation-delay: calc(var(--i, 0) * 60ms); }
 
-/* The app wall drifts sideways; each row holds two copies, so moving by half loops seamlessly. */
-@keyframes marquee {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
+.why-panel {
+  background: radial-gradient(ellipse at 82% 0%, #233c6b, transparent 66%), #101113;
+}
+html:has(.why-dialog[open], #features dialog[open]) { overflow: hidden; }
+
+@layer components {
+  .feature-preview {
+    @apply absolute flex bg-white/95 text-sm font-medium text-neutral-950 shadow-xl backdrop-blur-md @max-xs:scale-85;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .feature-preview { transition: translate 500ms var(--ease-standard); }
+    button:is(:hover, :focus-visible) .feature-preview { translate: 0 -0.35rem; }
+  }
+}
+
+/* The logo positions follow the endpoints of the six paths in the app map. */
+.app-map {
+  --app-size: clamp(2.75rem, 10vw, 3.75rem);
+  height: clamp(18rem, 58vw, 24rem);
+}
+.app-map::before {
+  content: "";
+  position: absolute;
+  inset: -10% -5%;
+  z-index: -1;
+  background: radial-gradient(circle, var(--line-strong) 1px, transparent 1.2px) center / 18px 18px;
+  mask-image: radial-gradient(ellipse, black 20%, transparent 72%);
+}
+.app-hub {
+  --app-size: clamp(3.75rem, 13vw, 5.25rem);
+  border-radius: 22%;
+  box-shadow: 0 0 0 6px var(--page), 0 0 0 7px rgb(65 136 255 / 42%), 0 0 64px 8px rgb(0 80 240 / 26%);
+}
+.app-hub img { padding: 12%; }
+.app-node { left: 24%; top: 15%; }
+.app-node:nth-child(even) { left: 76%; }
+.app-node:nth-child(3) { left: 12%; top: 50%; }
+.app-node:nth-child(4) { left: 88%; top: 50%; }
+.app-node:nth-child(n+5) { top: 85%; }
+.app-connections:has([value="soon"]:checked) .available-apps,
+.app-connections:not(:has([value="soon"]:checked)) .upcoming-apps { display: none; }
+.app-signal { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .app-node a { animation: rise 340ms var(--ease-standard) backwards; }
+  .app-signal { display: block; stroke-dasharray: 10 110; animation: app-flow 4s ease-in-out infinite; }
+  .app-connections:is(:hover, :focus-within) .app-signal { animation-play-state: paused; }
+}
+@keyframes app-flow {
+  0% { stroke-dashoffset: 10; }
+  72%, 100% { stroke-dashoffset: -100; }
 }
 
 /* Things drawn for one theme only (the logo, the theme toggle's icon), shown by CSS so they are right from the first paint. */

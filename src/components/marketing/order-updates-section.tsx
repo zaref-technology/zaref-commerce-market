@@ -11,7 +11,7 @@ const events = [
 export function OrderUpdatesSection() {
   return (
     <section id="updates" aria-labelledby="updates-title" className="scroll-mt-16 border-t border-line py-24 sm:py-32">
-      <div className="mx-auto grid max-w-310 gap-14 px-4 sm:px-8 lg:grid-cols-12 lg:items-center lg:gap-12">
+      <div className="mx-auto grid max-w-310 grid-cols-1 gap-14 px-4 sm:px-8 lg:grid-cols-12 lg:items-center lg:gap-12">
         <div className="lg:col-span-6">
           <SectionIntro
             id="updates-title"

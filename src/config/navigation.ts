@@ -79,7 +79,7 @@ export const navigation: readonly NavItem[] = [
         {
           title: "See it working",
           links: [
-            { label: "Stores selling on ZAREF", href: "/#showcase", icon: ShoppingBag },
+            { label: "Why ZAREF Commerce?", href: "/#why-zaref", icon: Store },
             { label: "One order, start to finish", href: "/#platform", icon: Workflow },
             { label: "WhatsApp order updates", href: "/#updates", icon: MessageCircle },
           ],

@@ -4,7 +4,7 @@ import { SiteFooter } from "@/components/layout/site-footer";
 import { FinalCtaSection } from "@/components/marketing/final-cta-section";
 import { PageHero } from "@/components/marketing/page-hero";
 import { SectionIntro } from "@/components/marketing/section-intro";
-import { StoreShowcase } from "@/components/marketing/store-showcase";
+import { WhyZarefSection } from "@/components/marketing/why-zaref-section";
 import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
@@ -46,7 +46,7 @@ export default function AboutPage() {
             </ol>
           </div>
         </section>
-        <StoreShowcase />
+        <WhyZarefSection />
         <FinalCtaSection title="See what the workspace can do for your store" />
       </main>
       <SiteFooter />
