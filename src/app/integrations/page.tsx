@@ -1,23 +1,29 @@
-import type { Metadata } from "next";
+import Link from "next/link";
+import { siteConfig } from "@/config/site";
+import { PageSchema } from "@/components/page-schema";
+import { pageMetadata } from "@/config/pages";
 import { SiteHeader } from "@/components/layout/site-header";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { AppTile } from "@/components/marketing/app-tile";
 import { FinalCtaSection } from "@/components/marketing/final-cta-section";
 import { PageHero } from "@/components/marketing/page-hero";
-import { siteConfig } from "@/config/site";
 import { integrationCategories, liveApps } from "@/data/integrations";
 import { cn, slugify } from "@/lib/utils";
 
-export const metadata: Metadata = {
-  title: "Apps and Integrations",
-  description: "Connect couriers, payment gateways, WhatsApp and SMS, email, sales channels and analytics to your ZAREF Commerce store: Shiprocket, Delhivery, Razorpay, Cashfree, PayU, Stripe, Meta and Google.",
-  alternates: { canonical: "/integrations" },
-  openGraph: { images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "ZAREF Commerce apps and integrations" }], title: "ZAREF Commerce Apps and Integrations", description: "Couriers, payments, WhatsApp, email, sales channels and analytics for your store.", url: siteConfig.url + "/integrations" },
-};
+export const metadata = pageMetadata("/integrations");
 
 export default function IntegrationsPage() {
   return (
     <>
+      <PageSchema path="/integrations" mainEntity={{
+        "@type": "ItemList",
+        name: "Available integrations",
+        numberOfItems: liveApps.length,
+        itemListElement: liveApps.map((app, index) => ({
+          "@type": "ListItem", name: app.name, position: index + 1,
+          url: siteConfig.url + "/integrations#app-" + slugify(app.name),
+        })),
+      }} />
       <SiteHeader />
       <main>
         <PageHero
@@ -44,6 +50,11 @@ export default function IntegrationsPage() {
                   <div className="lg:sticky lg:top-24">
                     <h2 id={`cat-${category.key}`} className="text-2xl font-medium tracking-[-.015em] text-ink">{category.title}</h2>
                     <p className="mt-3 text-[15px] leading-7 text-ink-2">{category.intro}</p>
+                    {category.key === "shipping" && (
+                      <Link href="/shipping-calculator" className="mt-4 inline-block text-sm font-medium text-accent hover:underline">
+                        Compare India Post rates with the free shipping calculator
+                      </Link>
+                    )}
                   </div>
                 </div>
                 <ul className="grid gap-px overflow-hidden rounded-xl border border-line bg-line sm:grid-cols-2 lg:col-span-8">

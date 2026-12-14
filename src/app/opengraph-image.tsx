@@ -39,7 +39,7 @@ export default async function OpenGraphImage() {
               </div>
             ))}
           </div>
-          <div style={{ fontSize: 20, color: "#8a8a8a" }}>A product by ZAREF · commerce.zaref.in</div>
+          <div style={{ fontSize: 20, color: "#8a8a8a" }}>A product by ZAREF · zarefcommerce.in</div>
         </div>
       </div>
     ),

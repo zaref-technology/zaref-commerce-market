@@ -1,18 +1,13 @@
-import type { Metadata } from "next";
+import { PageSchema } from "@/components/page-schema";
+import { pageMetadata } from "@/config/pages";
 import { SiteHeader } from "@/components/layout/site-header";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { FinalCtaSection } from "@/components/marketing/final-cta-section";
 import { PageHero } from "@/components/marketing/page-hero";
 import { SectionIntro } from "@/components/marketing/section-intro";
 import { WhyZarefSection } from "@/components/marketing/why-zaref-section";
-import { siteConfig } from "@/config/site";
 
-export const metadata: Metadata = {
-  title: "About ZAREF Commerce",
-  description: "ZAREF Commerce is a product by ZAREF. Learn about its approach to bringing branded storefronts and practical merchant operations together.",
-  alternates: { canonical: "/about" },
-  openGraph: { images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "About ZAREF Commerce" }], title: "About ZAREF Commerce", description: "A practical commerce workspace for growing product businesses.", url: siteConfig.url + "/about" },
-};
+export const metadata = pageMetadata("/about");
 
 const principles = [
   { title: "Start with the customer-facing store", text: "A brand's online storefront is where customers discover products, understand the offer and decide what to buy." },
@@ -23,18 +18,19 @@ const principles = [
 export default function AboutPage() {
   return (
     <>
+      <PageSchema path="/about" />
       <SiteHeader />
       <main>
         <PageHero
           label="About"
-          title="Commerce tools should make everyday store work easier to see"
+          title="Why we built ZAREF Commerce"
           lead="ZAREF Commerce is a product by ZAREF, a software company that builds web and mobile applications and business systems. It brings a branded online storefront and the essential work around it into one merchant workspace for Indian product businesses."
         />
         <section className="py-20 sm:py-28">
           <div className="mx-auto max-w-310 px-4 sm:px-8">
             <SectionIntro
               title="A connected view of running an online store"
-              lead="Selling online involves more than publishing a website. Product information needs to stay organised, stock needs attention and orders need follow-through. ZAREF brings these workflows together without presenting every possible integration as already automated."
+              lead="When a shopper places an order, the team needs to know what sold, how much stock is left and what to ship. ZAREF Commerce keeps those details together from checkout to delivery."
             />
             <ol className="mt-14 grid gap-px overflow-hidden rounded-2xl border border-line-strong bg-line md:grid-cols-3">
               {principles.map((principle) => (

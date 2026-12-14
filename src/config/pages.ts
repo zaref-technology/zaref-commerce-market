@@ -1,0 +1,87 @@
+import type { Metadata } from "next";
+import { siteConfig } from "@/config/site";
+import { pricing } from "@/data/plans";
+import { rupees } from "@/lib/pricing";
+
+const monthly = pricing.plans.filter((plan) => plan.interval === "MONTH");
+export const startingPrice = monthly.length
+  ? rupees(Math.min(...monthly.map((plan) => plan.price.priceMinor)))
+  : null;
+
+/** Canonical public pages, shared by search metadata, the sitemap and structured data. */
+export const pages = {
+  "/": {
+    label: "Home",
+    title: "Ecommerce Platform for Indian Brands | ZAREF Commerce",
+    description: siteConfig.description,
+  },
+  "/features": {
+    label: "Features",
+    title: "Online Store & Order Management Features | ZAREF Commerce",
+    description: "Explore storefront design, product variants, inventory tracking, GST invoices, WhatsApp order updates and sales reports for your online store.",
+  },
+  "/solutions": {
+    label: "Solutions",
+    title: "Ecommerce for D2C Brands & Retailers | ZAREF Commerce",
+    description: "See how Indian D2C brands, independent retailers and growing teams can launch a branded store, import stock and manage online orders together.",
+  },
+  "/integrations": {
+    label: "Integrations",
+    title: "Payment, Shipping & WhatsApp Integrations | ZAREF Commerce",
+    description: "Find apps for your store, including Razorpay, Shiprocket, Delhivery and WhatsApp. See which integrations are available and what you need to connect them.",
+  },
+  "/shipping-calculator": {
+    label: "Shipping calculator",
+    title: "Free Shipping Cost Calculator for India | ZAREF Commerce",
+    description: "Compare India Post Parcel and Speed Post charges by PIN code and weight. Enter pick-up and delivery PINs to estimate base postage in India before GST.",
+  },
+  "/pricing": {
+    label: "Pricing",
+    title: "Ecommerce Plans & Pricing in India | ZAREF Commerce",
+    description: `${startingPrice ? `Plans start at ${startingPrice} per month. ` : ""}Compare monthly and yearly pricing, product limits, orders, team seats and AI credits for your ZAREF Commerce store.`,
+  },
+  "/about": {
+    label: "About",
+    title: "About ZAREF Commerce | Built for Indian Businesses",
+    description: "Learn why ZAREF built an ecommerce platform that brings the online storefront, product catalogue, stock and orders together for Indian merchants.",
+  },
+  "/contact": {
+    label: "Contact",
+    title: "Contact ZAREF Commerce | Plans & Store Setup",
+    description: "Talk to the ZAREF team on WhatsApp, by phone or by email. Get help choosing a plan, setting up your merchant account and launching your store.",
+  },
+  "/docs": {
+    label: "Getting started",
+    title: "How to Set Up Your Online Store | ZAREF Commerce",
+    description: "Follow the ZAREF Commerce setup guide and Hindi video tutorial. Add products, connect payments, configure shipping and prepare for your first order.",
+  },
+} as const;
+
+export type PagePath = keyof typeof pages;
+export const pagePaths = Object.keys(pages) as PagePath[];
+
+export function socialImage(path: PagePath) {
+  const shipping = path === "/shipping-calculator";
+  return {
+    url: siteConfig.url + (shipping ? "/shipping-calculator/opengraph-image" : "/opengraph-image"),
+    width: 1200,
+    height: 630,
+    type: "image/png",
+    alt: shipping
+      ? "ZAREF Commerce free shipping calculator for India Post Parcel and Speed Post by PIN code and weight"
+      : "ZAREF Commerce — your brand’s online store, and every order behind it",
+  };
+}
+
+export function pageMetadata(path: PagePath): Metadata {
+  const { title, description } = pages[path];
+  const url = siteConfig.url + path;
+  const images = [socialImage(path)];
+  return {
+    title,
+    description,
+    alternates: { canonical: url },
+    openGraph: { type: "website", siteName: siteConfig.name, locale: siteConfig.locale, title, description, url, images },
+    twitter: { card: "summary_large_image", title, description, images },
+  };
+}

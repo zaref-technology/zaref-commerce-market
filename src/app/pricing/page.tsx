@@ -1,4 +1,5 @@
-import type { Metadata } from "next";
+import { PageSchema } from "@/components/page-schema";
+import { pageMetadata, startingPrice } from "@/config/pages";
 import { CreditCard, MessageCircle, Sparkles, Truck } from "lucide-react";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
@@ -11,12 +12,7 @@ import { siteConfig } from "@/config/site";
 import { limitValue } from "@/data/plan-labels";
 import { pricing as data } from "@/data/plans";
 
-export const metadata: Metadata = {
-  title: "Pricing",
-  description: "ZAREF Commerce plans for Indian product businesses: a branded storefront and merchant workspace, priced in rupees, monthly or yearly.",
-  alternates: { canonical: "/pricing" },
-  openGraph: { title: "ZAREF Commerce Pricing", description: "Plans for every size of store, priced in rupees.", url: siteConfig.url + "/pricing", images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "ZAREF Commerce pricing" }] },
-};
+export const metadata = pageMetadata("/pricing");
 
 const otherCosts = [
   { icon: CreditCard, title: "Payment gateways", text: "Razorpay, Cashfree, PayU and Stripe charge their own fee on each payment, paid to them from your account." },
@@ -31,6 +27,7 @@ export default function PricingPage() {
 
   return (
     <>
+      <PageSchema path="/pricing" />
       <SiteHeader />
       <main>
         <PageHero
@@ -38,6 +35,7 @@ export default function PricingPage() {
           title={data.plans.length === 1 ? "One plan with everything your store needs" : "Pick a plan for the size of your store"}
           lead={
             <>
+              {startingPrice && `Plans start at ${startingPrice} per month. `}
               {data.plans.length > 1
                 ? "Every plan includes your branded storefront and merchant workspace. Choose based on your catalogue size, order volume and team size."
                 : "Your branded storefront and the merchant workspace, with everything below included. Prices are in rupees."}

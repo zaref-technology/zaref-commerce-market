@@ -1,4 +1,5 @@
-import type { Metadata } from "next";
+import { PageSchema } from "@/components/page-schema";
+import { pageMetadata } from "@/config/pages";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Mail, MessageCircle, Phone } from "lucide-react";
 import { EnquiryForm } from "@/components/contact/enquiry-form";
@@ -7,12 +8,7 @@ import { SiteHeader } from "@/components/layout/site-header";
 import { PageHero } from "@/components/marketing/page-hero";
 import { emailLink, siteConfig, whatsappLink } from "@/config/site";
 
-export const metadata: Metadata = {
-  title: "Contact the ZAREF team",
-  description: "Talk to the ZAREF team about starting your online store on ZAREF Commerce: WhatsApp, call or email, or send an enquiry.",
-  alternates: { canonical: "/contact" },
-  openGraph: { images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Contact ZAREF Commerce" }], title: "Contact ZAREF Commerce", description: "WhatsApp, call or email the ZAREF team about your store.", url: siteConfig.url + "/contact" },
-};
+export const metadata = pageMetadata("/contact");
 
 const { contact } = siteConfig;
 
@@ -31,6 +27,7 @@ const before = [
 export default function ContactPage() {
   return (
     <>
+      <PageSchema path="/contact" />
       <SiteHeader />
       <main>
         <PageHero
