@@ -66,10 +66,10 @@ export function socialImage(path: PagePath) {
     url: siteConfig.url + (shipping ? "/shipping-calculator/opengraph-image" : "/opengraph-image"),
     width: 1200,
     height: 630,
-    type: "image/png",
+    type: shipping ? "image/png" : "image/jpeg",
     alt: shipping
       ? "ZAREF Commerce free shipping calculator for India Post Parcel and Speed Post by PIN code and weight"
-      : "ZAREF Commerce — your brand’s online store, and every order behind it",
+      : "ZAREF Commerce — Your brand’s online store, and every order behind it. A woman selects clothing from a rack.",
   };
 }
 
