@@ -6,23 +6,24 @@ ZAREF Commerce is a product by ZAREF (https://www.zaref.in), a software company 
 
 ## Canonical websites
 
-- Public website: https://commerce.zaref.in/
+- Public website: https://zarefcommerce.in/
 - Company website (ZAREF): https://www.zaref.in/
 - Merchant application: https://merchant.zarefcommerce.in/
 - Merchant sign-in: https://merchant.zarefcommerce.in/login
-- XML sitemap: https://commerce.zaref.in/sitemap.xml
-- Robots policy: https://commerce.zaref.in/robots.txt
+- XML sitemap: https://zarefcommerce.in/sitemap.xml
+- Robots policy: https://zarefcommerce.in/robots.txt
 
 ## Product pages
 
-- [Platform overview](https://commerce.zaref.in/)
-- [Features and capabilities](https://commerce.zaref.in/features)
-- [Business solutions](https://commerce.zaref.in/solutions)
-- [Integrations and provider configuration](https://commerce.zaref.in/integrations)
-- [Pricing](https://commerce.zaref.in/pricing)
-- [About ZAREF Commerce](https://commerce.zaref.in/about)
-- [Getting started guide](https://commerce.zaref.in/docs)
-- [Contact and merchant onboarding](https://commerce.zaref.in/contact)
+- [Platform overview](https://zarefcommerce.in/)
+- [Features and capabilities](https://zarefcommerce.in/features)
+- [Business solutions](https://zarefcommerce.in/solutions)
+- [Integrations and provider configuration](https://zarefcommerce.in/integrations)
+- [Free shipping cost calculator](https://zarefcommerce.in/shipping-calculator)
+- [Pricing](https://zarefcommerce.in/pricing)
+- [About ZAREF Commerce](https://zarefcommerce.in/about)
+- [Getting started guide](https://zarefcommerce.in/docs)
+- [Contact and merchant onboarding](https://zarefcommerce.in/contact)
 
 ## What the platform covers
 
@@ -58,7 +59,7 @@ Merchant workspaces are currently provisioned with the ZAREF team. Public self-s
 
 ## Important product boundaries
 
-- commerce.zaref.in is the public marketing and product education website.
+- zarefcommerce.in is the public marketing and product education website.
 - merchant.zarefcommerce.in is the separate merchant application.
 - This website is not the merchant dashboard or a public API reference.
 - Provider registries and configuration screens should not be interpreted as proof of live provider activation.
@@ -69,4 +70,4 @@ Merchant workspaces are currently provisioned with the ZAREF team. Public self-s
 - Product name: ZAREF Commerce
 - Organisation/brand: ZAREF
 - Primary market context: Indian product businesses, D2C brands and independent retailers.
-- Canonical public domain: https://commerce.zaref.in/
+- Canonical public domain: https://zarefcommerce.in/

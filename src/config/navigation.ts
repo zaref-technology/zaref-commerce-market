@@ -1,6 +1,6 @@
 import type { LucideIcon } from "lucide-react";
 import {
-  BarChart3, BookOpen, Building2, CirclePlay, CircleHelp, CreditCard, Mail, MessageCircle, Package, PlugZap, ShoppingBag, Store, Truck, Users,
+  BarChart3, BookOpen, Building2, Calculator, CirclePlay, CircleHelp, CreditCard, Mail, MessageCircle, Package, PlugZap, ShoppingBag, Store, Truck, Users,
   UsersRound, Workflow, Youtube,
 } from "lucide-react";
 import { siteConfig } from "@/config/site";
@@ -116,6 +116,7 @@ export const navigation: readonly NavItem[] = [
           links: [
             { label: "Getting started", href: "/docs", icon: BookOpen },
             { label: "Setup video", href: "/docs#setup-video", icon: CirclePlay, note: "2:30, in Hindi" },
+            { label: "Shipping calculator", href: "/shipping-calculator", icon: Calculator },
             { label: "Questions and answers", href: "/#faq", icon: CircleHelp },
           ],
         },
