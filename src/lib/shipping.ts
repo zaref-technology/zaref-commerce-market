@@ -1,10 +1,50 @@
 export const postageSources = {
   parcel: "https://www.indiapost.gov.in/mail%26Parcel/mailproducts/domesticservices/indiapostparcel",
   speed: "https://www.indiapost.gov.in/mail%26Parcel/mailproducts/domesticservices/speedpostparceldomestic",
-  pincode: "https://www.indiapost.gov.in/calculate-postage",
 } as const;
 
-export const postageZones = ["Local", "Within state", "Zone / Metro", "Other states"] as const;
+const postageZones = ["Local", "Within state", "Zone / Metro", "Other states"] as const;
+
+export const pinPattern = "[1-9][0-9]{5}";
+export const validPin = new RegExp(`^${pinPattern}$`);
+
+export type PostalDirectory = Readonly<Record<string, {
+  states: string;
+  districts: string;
+  office: string;
+  officeCount: number;
+} | undefined>>;
+
+export function estimateRoute(
+  pickup: string,
+  delivery: string,
+  grams: number,
+  directory: PostalDirectory,
+) {
+  const pickupStates = validPin.test(pickup) ? directory[pickup]?.states : undefined;
+  const deliveryStates = validPin.test(delivery) ? directory[delivery]?.states : undefined;
+  if (!pickupStates || !deliveryStates) return null;
+
+  const from = pickupStates.split("|");
+  const to = deliveryStates.split("|");
+  const sameState = from.some((state) => to.includes(state));
+  const differentStates = from.some((state) => to.some((destination) => state !== destination));
+  // A PIN directory identifies states, but cannot resolve municipality or postal tariff zones.
+  const zones = pickup === delivery ? [0] : [
+    ...(sameState ? [0, 1] : []),
+    ...(differentStates ? [2, 3] : []),
+  ];
+  const rates = zones.flatMap((zone) => {
+    const rate = estimatePostage(grams, zone);
+    return rate ? [rate] : [];
+  });
+  if (!rates.length) return null;
+  const range = (service: "parcel" | "speed") => {
+    const amounts = rates.map((rate) => rate[service]);
+    return { min: Math.min(...amounts), max: Math.max(...amounts) };
+  };
+  return { pickupStates: from, deliveryStates: to, parcel: range("parcel"), speed: range("speed") };
+}
 
 // India Post published retail tariffs effective 1 August 2026, in INR before GST.
 const weightLimits = [500, 1000, 1500, 2000, 3000, 4000, 5000];

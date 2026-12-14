@@ -1,4 +1,5 @@
-import type { Metadata } from "next";
+import { PageSchema } from "@/components/page-schema";
+import { pageMetadata } from "@/config/pages";
 import Link from "next/link";
 import { ArrowDown } from "lucide-react";
 import { SiteHeader } from "@/components/layout/site-header";
@@ -8,32 +9,23 @@ import { FaqSection } from "@/components/marketing/faq-section";
 import { FinalCtaSection } from "@/components/marketing/final-cta-section";
 import { PageHero } from "@/components/marketing/page-hero";
 import { buttonVariants } from "@/components/ui/button";
-import { siteConfig, startAction } from "@/config/site";
+import { startAction } from "@/config/site";
 import { featureGroups } from "@/data/features";
 
-export const metadata: Metadata = {
-  title: "Commerce Platform Features",
-  description: "Explore ZAREF Commerce capabilities for branded storefronts, product catalogues, variants, collections, inventory, orders, customers, reports and payment configuration.",
-  alternates: { canonical: "/features" },
-  openGraph: {
-    title: "ZAREF Commerce Platform Features",
-    description: "Explore the tools that connect your storefront and merchant operations.",
-    url: siteConfig.url + "/features",
-    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "ZAREF Commerce platform features" }]
-  },
-};
+export const metadata = pageMetadata("/features");
 
 const providers = ["Razorpay", "Cashfree Payments", "PayU", "Stripe"];
 
 export default function FeaturesPage() {
   return (
     <>
+      <PageSchema path="/features" />
       <SiteHeader />
       <main>
         <PageHero
           label="Features"
-          title="Everything around your online store, in one workspace"
-          lead="Build a branded storefront, organise products and run the orders, customers and reports behind it from one merchant workspace, made for Indian product businesses."
+          title="Tools to build and run your online store"
+          lead="Use ZAREF Commerce to publish your catalogue, track stock, take payments and ship orders. Your team can manage customer messages, GST invoices and sales reports in the same workspace."
           actions={
             <>
               <Link href={startAction.href} className={buttonVariants({ size: "lg" })}>{startAction.label}</Link>

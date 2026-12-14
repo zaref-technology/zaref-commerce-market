@@ -78,3 +78,15 @@ The photos in `public/features/` are from Pexels and use the [Pexels license](ht
 - [Orders and checkout](https://images.pexels.com/photos/7620904/pexels-photo-7620904.jpeg)
 - [Customers](https://images.pexels.com/photos/3932728/pexels-photo-3932728.jpeg)
 - [Reports and team](https://images.pexels.com/photos/5410067/pexels-photo-5410067.jpeg)
+
+## Shipping calculator data
+
+`src/data/pincode-directory.json` maps PIN codes to post office, district and state information using the Department of Posts [All India PIN Code Directory](https://data.gov.in/resource/all-india-pincode-directory-till-last-month) under GODL-India. The May 2024 snapshot is [mirrored on GitHub](https://github.com/dropdevrahul/pincodes-india/blob/d262069/pincode.csv). Test-office rows are removed. The lookup shows one representative office per PIN and counts other distinct office names. Head offices are preferred, followed by sub offices. Districts and states are deduplicated.
+
+Retail rate tables and their official sources are in `src/lib/shipping.ts`. The calculator uses the local slab for equal PINs, a local-to-within-state range for different PINs in the same state, and a zone-to-other-states range for inter-state routes.
+
+## Search and link previews
+
+Keep public routes, titles and descriptions in `src/config/pages.ts`. Each page uses the same path for `pageMetadata` and `PageSchema`. The sitemap uses that list. Update `public/llms.txt` when routes or product capabilities change.
+
+The site shares the 1200 × 630 PNG at `/opengraph-image`. Only the shipping calculator uses `/shipping-calculator/opengraph-image`. After a production build, check the generated HTML and both image responses in `.next/server/app`. The preview files end in `.body` and contain PNG data.

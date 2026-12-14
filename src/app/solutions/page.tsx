@@ -1,4 +1,5 @@
-import type { Metadata } from "next";
+import { PageSchema } from "@/components/page-schema";
+import { pageMetadata } from "@/config/pages";
 import Link from "next/link";
 import { Check } from "lucide-react";
 import { SiteHeader } from "@/components/layout/site-header";
@@ -10,17 +11,7 @@ import { buttonVariants } from "@/components/ui/button";
 import { siteConfig, startAction } from "@/config/site";
 import { slugify } from "@/lib/utils";
 
-export const metadata: Metadata = {
-  title: "Commerce Solutions for Growing Businesses",
-  description: "Explore how ZAREF Commerce helps Indian product brands, independent retailers and growing teams build branded storefronts and organise catalogue, inventory and order workflows.",
-  alternates: { canonical: "/solutions" },
-  openGraph: {
-    title: "Commerce Solutions for Growing Businesses | ZAREF Commerce",
-    description: "A connected commerce workspace for the different ways businesses sell online.",
-    url: siteConfig.url + "/solutions",
-    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "ZAREF Commerce solutions" }]
-  },
-};
+export const metadata = pageMetadata("/solutions");
 
 const audiences = [
   {
@@ -49,12 +40,13 @@ const audiences = [
 export default function SolutionsPage() {
   return (
     <>
+      <PageSchema path="/solutions" />
       <SiteHeader />
       <main>
         <PageHero
           label="Solutions"
-          title="Commerce that fits the way your business already works"
-          lead={`For Indian product businesses moving to a more organised online presence, ZAREF brings the branded storefront and the work behind it into one workspace.${siteConfig.selfServeSignup ? "" : " Merchant access is set up with the ZAREF team."}`}
+          title="Online stores for Indian brands and retailers"
+          lead={`Start a D2C brand on your own domain, bring an existing shop online or share order fulfilment across a team.${siteConfig.selfServeSignup ? "" : " Merchant access is set up with the ZAREF team."}`}
           actions={<Link href={startAction.href} className={buttonVariants({ size: "lg" })}>{startAction.label}</Link>}
         />
         <section className="py-16 sm:py-24">
