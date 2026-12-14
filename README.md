@@ -89,4 +89,4 @@ Retail rate tables and their official sources are in `src/lib/shipping.ts`. The 
 
 Keep public routes, titles and descriptions in `src/config/pages.ts`. Each page uses the same path for `pageMetadata` and `PageSchema`. The sitemap uses that list. Update `public/llms.txt` when routes or product capabilities change.
 
-The site shares the 1200 × 630 PNG at `/opengraph-image`. Only the shipping calculator uses `/shipping-calculator/opengraph-image`. After a production build, check the generated HTML and both image responses in `.next/server/app`. The preview files end in `.body` and contain PNG data.
+The site shares the 1200 × 630 JPEG in `src/assets/zaref-commerce.jpg` at `/opengraph-image`. The image uses the first frame of the “Choosing clothes” clip credited above, the ZAREF logo and the homepage tagline. Only the shipping calculator uses `/shipping-calculator/opengraph-image`. After a production build, check the generated HTML and both image responses in `.next/server/app`. The preview files end in `.body` and contain JPEG and PNG data respectively.
