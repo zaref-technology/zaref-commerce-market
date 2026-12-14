@@ -6,7 +6,7 @@ import { FinalCtaSection } from "@/components/marketing/final-cta-section";
 import { PageHero } from "@/components/marketing/page-hero";
 import { siteConfig } from "@/config/site";
 import { integrationCategories, liveApps } from "@/data/integrations";
-import { cn } from "@/lib/utils";
+import { cn, slugify } from "@/lib/utils";
 
 export const metadata: Metadata = {
   title: "Apps and Integrations",
@@ -48,10 +48,10 @@ export default function IntegrationsPage() {
                 </div>
                 <ul className="grid gap-px overflow-hidden rounded-xl border border-line bg-line sm:grid-cols-2 lg:col-span-8">
                   {category.apps.map((app) => (
-                    <li key={app.name} className="flex flex-col bg-page p-5">
-                      <div className="flex items-start justify-between gap-3">
+                    <li key={app.name} id={`app-${slugify(app.name)}`} className="@container flex scroll-mt-24 flex-col bg-page p-5 target:bg-accent-soft">
+                      <div className="flex flex-col items-start justify-between gap-3 @min-[18rem]:flex-row">
                         <div className="flex items-center gap-3">
-                          <AppTile app={app} size={40} className={cn(!app.live && "opacity-60")} />
+                          <AppTile app={app} size={40} />
                           <div>
                             <h3 className={cn("text-base font-medium", app.live ? "text-ink" : "text-ink-2")}>{app.name}</h3>
                             <p className="mt-0.5 text-xs text-ink-3">By {app.by}</p>

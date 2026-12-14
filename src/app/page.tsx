@@ -8,7 +8,7 @@ import { HeroSection } from "@/components/marketing/hero-section";
 import { OrderUpdatesSection } from "@/components/marketing/order-updates-section";
 import { PlatformSection } from "@/components/marketing/platform-section";
 import { SolutionsSection } from "@/components/marketing/solutions-section";
-import { StoreShowcase } from "@/components/marketing/store-showcase";
+import { WhyZarefSection } from "@/components/marketing/why-zaref-section";
 
 export default function HomePage() {
   return (
@@ -17,7 +17,7 @@ export default function HomePage() {
       <main>
         <HeroSection />
         <PlatformSection />
-        <StoreShowcase />
+        <WhyZarefSection />
         <FeaturesSection />
         <AppsSection />
         <SolutionsSection />
