@@ -11,7 +11,7 @@ interface FinalCtaSectionProps {
 export function FinalCtaSection({
   title = "Tell us what you sell. We will help you set up the store around it.",
   lead = siteConfig.selfServeSignup
-    ? "Start a 14-day free trial, no card needed, or sign in if your workspace is already active."
+    ? "Try it free for 14 days. No card needed. We help you set up."
     : "New merchant workspaces are set up with the ZAREF team. Start with a conversation, or sign in if your workspace is already active.",
 }: FinalCtaSectionProps) {
   return (

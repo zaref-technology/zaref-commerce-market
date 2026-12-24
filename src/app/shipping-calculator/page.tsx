@@ -37,7 +37,7 @@ export default function ShippingCalculatorPage() {
             <div>
               <h3 className="font-medium text-ink">Why does the calculator show a price range?</h3>
               <p>PIN codes identify the states on your route, but the exact postal zone can vary. The calculator uses the <a href="https://data.gov.in/resource/all-india-pincode-directory-till-last-month" className="text-accent underline underline-offset-4">Department of Posts PIN directory</a> to show the possible rates for your route. Your final postage depends on the exact zone and services selected.</p>
-              <p className="mt-2"><Link href="/integrations#shipping" className="text-accent underline underline-offset-4">Explore ZAREF’s shipping integrations</Link> for private courier options.</p>
+              <p className="mt-2"><Link href="/integrations#shipping" className="text-accent underline underline-offset-4">See the couriers you can connect</Link> to compare prices and book from your orders.</p>
             </div>
           </div>
         </section>

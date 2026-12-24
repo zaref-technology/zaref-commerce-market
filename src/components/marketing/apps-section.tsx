@@ -79,7 +79,7 @@ export function AppsSection() {
             Connect the tools<br /> you already use
           </h2>
           <p className="mx-auto mt-5 max-w-[26rem] text-base leading-relaxed text-pretty text-ink-2 sm:text-lg lg:mx-0">
-            Choose from {liveApps.length} apps to take payments, ship orders and keep customers updated.
+            Keep your own courier and payment accounts. {liveApps.length} apps are ready to connect.
           </p>
           <Link href="/integrations" className="group mt-7 inline-flex h-12 items-center gap-3 rounded-full bg-ink px-6 text-[15px] font-medium text-page transition-opacity hover:opacity-85">
             Explore all apps <ArrowRight aria-hidden="true" size={18} className="transition-transform motion-safe:group-hover:translate-x-1" />

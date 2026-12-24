@@ -58,7 +58,7 @@ export const commerceFeatures: CommerceFeature[] = [
   { title: "Homepage and content sections", description: "Shape the homepage with editable sections and organise the content customers see first.", icon: Layers3, group: "Storefront" },
   { title: "Pages, navigation and header/footer", description: "Manage store pages, navigation menus and the shared header and footer from your merchant workspace.", icon: Store, group: "Storefront" },
   { title: "Store SEO and custom domains", description: "Manage page-level SEO details and open your store at an address you own, subject to domain verification and setup.", icon: Globe, group: "Storefront" },
-  { title: "Storefront assistant", description: "A chat on your store that answers buyers’ questions from your own product information. Each answer uses an AI credit.", icon: MessageCircleQuestion, group: "Storefront" },
+  { title: "Storefront assistant", description: "Buyers get answers even while you sleep. A chat on your store answers questions from your own product information. Each answer uses an AI credit.", icon: MessageCircleQuestion, group: "Storefront" },
 
   // Catalogue
   { title: "Product catalogue", description: "Create and maintain product details, images, categories, brands and product attributes.", icon: Boxes, group: "Catalogue" },
@@ -71,10 +71,10 @@ export const commerceFeatures: CommerceFeature[] = [
   { title: "Order management", description: "Review orders, move them from packed to dispatched to delivered, cancel eligible orders and record cash collection.", icon: ShoppingBag, group: "Orders" },
   { title: "Delivery and COD rules", description: "Configure shipping charges, free-shipping thresholds, delivery pincodes, COD fees and COD order limits.", icon: Truck, group: "Orders" },
   { title: "GST invoices and credit notes", description: "Generate order invoices and applicable credit notes using the store's configured tax details.", icon: FileText, group: "Orders" },
-  { title: "Courier booking and tracking", description: "Book parcels through Shiprocket, Delhivery or iThink Logistics: compare prices, print labels, schedule pickups and track without typing tracking numbers.", icon: Truck, group: "Orders" },
+  { title: "Courier booking and tracking", description: "Pick the best price for each parcel. Book through Shiprocket, Delhivery or iThink Logistics, print labels, schedule pickups and track without typing tracking numbers.", icon: Truck, group: "Orders" },
   { title: "COD confirmation", description: "Ask every cash-on-delivery buyer to confirm by WhatsApp or SMS before you ship, and flag orders likely to come back.", icon: PhoneCall, group: "Orders" },
   { title: "Returns", description: "Record returns as parcels come back, receive them into stock and issue credit notes on the same order.", icon: PackageCheck, group: "Orders" },
-  { title: "Payment provider configuration", description: "Set up Razorpay, Cashfree, PayU or Stripe using merchant credentials. Live checkout requires successful connection, webhook and merchant verification.", icon: CreditCard, group: "Orders" },
+  { title: "Payment provider configuration", description: "Get paid straight into your own Razorpay, Cashfree, PayU or Stripe account. We help you connect it.", icon: CreditCard, group: "Orders" },
 
   // Customers
   { title: "Customer management", description: "Review customer profiles and order-related information, and manage customer account status.", icon: Users, group: "Customers" },
@@ -85,7 +85,7 @@ export const commerceFeatures: CommerceFeature[] = [
 
   // Reports and team
   { title: "Sales and inventory reports", description: "Who visits, how far they get through checkout and what sells, with CSV exports that leave out buyer names, emails and phone numbers.", icon: BarChart3, group: "Reports" },
-  { title: "Search insights", description: "See what buyers searched for and did not find, so you know what to add next.", icon: Search, group: "Reports" },
+  { title: "Search insights", description: "See what buyers wanted and could not find, so you know what to add next.", icon: Search, group: "Reports" },
   { title: "Workspace assistant", description: "Ask it to draft a discount code or a refund policy. Nothing is created until you confirm it.", icon: PenLine, group: "Reports" },
   { title: "Team and roles", description: "Add people to help with products, stock or orders. Each person has one role and access to your store only.", icon: UsersRound, group: "Reports" },
 
@@ -94,10 +94,10 @@ export const commerceFeatures: CommerceFeature[] = [
   { title: "Google Shopping and Instagram", description: "Show your products on Google Shopping and the Facebook & Instagram Shop from the same catalogue. Amazon, Flipkart and Meesho are coming soon.", icon: ShoppingBag, group: "Connections" },
   { title: "Analytics and advertising", description: "Google Analytics 4, Google Tag Manager, Meta Pixel and the Meta Conversions API, so ads are measured even when a browser blocks the pixel.", icon: BarChart3, group: "Connections" },
   { title: "SMS and email from your own provider", description: "SMS through MSG91, 2Factor, Twilio, Fast2SMS, Textlocal or Gupshup with DLT templates, and email through your own SMTP server, Resend, SendGrid, Brevo, Postmark or Mailgun.", icon: Mail, group: "Connections" },
-  { title: "Abandoned checkout reminders", description: "Configure email reminders for eligible unpaid checkouts. The feature is off by default and subject to plan access and email setup.", icon: Mail, group: "Connections" },
+  { title: "Abandoned checkout reminders", description: "Bring back buyers who left without paying, with an email reminder. Turn it on once your email is set up.", icon: Mail, group: "Connections" },
 
   // Setup
-  { title: "Merchant workspace onboarding", description: "Get your merchant workspace provisioned with the ZAREF team. Public self-service signup is not currently the standard access path.", icon: Store, group: "Setup" },
+  { title: "Merchant workspace onboarding", description: "Start on your own with a 14-day free trial, or ask our team to help you set up.", icon: Store, group: "Setup" },
 ];
 
 export const featuresIn = (group: FeatureGroupKey) => commerceFeatures.filter((feature) => feature.group === group);

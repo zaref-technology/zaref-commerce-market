@@ -12,7 +12,7 @@ export const metadata = pageMetadata("/about");
 const principles = [
   { title: "Start with the customer-facing store", text: "A brand's online storefront is where customers discover products, understand the offer and decide what to buy." },
   { title: "Connect the work behind each order", text: "Catalogue, stock, customers and order workflows belong close to the storefront they support." },
-  { title: "Be clear about what is ready", text: "Provider activation, onboarding and operational capabilities should be explained honestly, including where setup or verification is required." },
+  { title: "Be clear about what is ready", text: "We tell you what works today, what needs setup, and what is still coming." },
 ];
 
 export default function AboutPage() {
@@ -23,8 +23,8 @@ export default function AboutPage() {
       <main>
         <PageHero
           label="About"
-          title="Why we built ZAREF Commerce"
-          lead="ZAREF Commerce is a product by ZAREF, a software company that builds web and mobile applications and business systems. It brings a branded online storefront and the essential work around it into one merchant workspace for Indian product businesses."
+          title="Built so sellers keep more of what they earn"
+          lead="ZAREF Commerce is a product by ZAREF, a software company that builds web and mobile applications and business systems. It brings a branded online storefront and the essential work around it into one merchant workspace for businesses that sell products."
         />
         <section className="py-20 sm:py-28">
           <div className="mx-auto max-w-310 px-4 sm:px-8">

@@ -19,7 +19,7 @@ ZAREF Commerce is a product by ZAREF (https://www.zaref.in), a software company 
 - [Features](https://zarefcommerce.in/features) lists tools for catalogues, orders, customer support and reporting.
 - [Business solutions](https://zarefcommerce.in/solutions) covers Indian D2C brands, retailers and growing teams.
 - [Integrations](https://zarefcommerce.in/integrations) separates available providers from those marked coming soon.
-- [Pricing](https://zarefcommerce.in/pricing) lists current INR prices, billing periods, plan limits and separate provider charges.
+- [Pricing](https://zarefcommerce.in/pricing) lists current INR prices, billing periods, plan limits and separate provider charges. ZAREF takes no commission on sales.
 - [About ZAREF Commerce](https://zarefcommerce.in/about) explains who builds the platform.
 - [Store setup guide](https://zarefcommerce.in/docs) includes a Hindi walkthrough and a pre-launch checklist.
 - [Contact the team](https://zarefcommerce.in/contact) for plan selection and help opening a merchant account.
@@ -59,7 +59,7 @@ Shipping rules can be configured. Couriers can be booked through Shiprocket, Del
 
 ## Merchant onboarding
 
-Merchant workspaces are currently provisioned with the ZAREF team. Public self-service signup is not the standard access path. Existing merchants can sign in at https://merchant.zarefcommerce.in/login.
+Merchants can start a 14-day free trial at https://merchant.zarefcommerce.in/signup with no card, or ask the ZAREF team for help with setup. Existing merchants can sign in at https://merchant.zarefcommerce.in/login.
 
 ## Important product boundaries
 

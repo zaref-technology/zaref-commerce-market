@@ -88,7 +88,7 @@ export function FeaturesSection() {
       <div className="mx-auto max-w-310 px-5 sm:px-8">
         <div className="mb-8 flex flex-wrap items-center justify-between gap-x-6 gap-y-4 sm:mb-10">
           <h2 id="features-title" className="text-[clamp(2rem,4.4vw,3.625rem)] leading-[1.06] font-medium tracking-[-.045em] text-balance text-ink">
-            Run your store from one workspace
+            One screen, not five apps
           </h2>
           <Link href="/features" className="group inline-flex items-center gap-2 text-[15px] font-medium text-accent transition-colors hover:text-accent-strong">
             See all {commerceFeatures.length} features <ArrowRight aria-hidden="true" size={17} className="transition-transform motion-safe:group-hover:translate-x-1" />
@@ -113,7 +113,7 @@ export function FeaturesSection() {
             </li>
           ))}
         </FeatureCarousel>
-        <p className="mt-6 text-sm leading-relaxed text-ink-2">Some features depend on your plan, permissions, configuration and provider verification.</p>
+        <p className="mt-6 text-sm leading-relaxed text-ink-2">Some features need a short setup. We help you with it.</p>
       </div>
     </section>
   );

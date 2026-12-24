@@ -23,17 +23,17 @@ const audiences = [
   },
   {
     label: "Independent retailers",
-    title: "Give everyday selling one organised home",
+    title: "Stop losing orders in WhatsApp chats",
     description: "Move from scattered product lists and chat orders to one store where stock, orders and cash on delivery stay connected.",
     Scene: RetailScene,
     points: ["CSV import for an existing product list", "Stock levels and stock history", "Order desk from packed to delivered", "Cash on delivery with pincode rules", "GST invoices and credit notes"],
   },
   {
     label: "Growing teams",
-    title: "Share the work as the business grows",
+    title: "Let your team work without seeing everything",
     description: "Give each person the role they need, see what sells and what buyers could not find, and hand repetitive drafting to the assistant.",
     Scene: TeamScene,
-    points: ["Team members with one role each", "Sales, checkout and stock reports", "Search insights and back-in-stock requests", "Workspace assistant that drafts, you confirm", "Payment provider configuration"],
+    points: ["Team members with one role each", "Sales, checkout and stock reports", "Search insights and back-in-stock requests", "Workspace assistant that drafts, you confirm", "Payments through your own account"],
   },
 ];
 

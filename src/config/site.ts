@@ -12,7 +12,7 @@ export const siteConfig = {
    * While it is off, new merchants are set up with the ZAREF team and the site says so.
    * Turn this on only when sign-up is open in production: every primary call to action follows it.
    */
-  selfServeSignup: false,
+  selfServeSignup: true,
   locale: "en_IN",
   /** The company behind the product. */
   company: { name: "ZAREF", url: "https://www.zaref.in" },

@@ -49,7 +49,7 @@ export default function FeaturesPage() {
             <div className="mt-16 grid gap-8 rounded-2xl border border-line-strong bg-card p-6 sm:p-10 lg:grid-cols-12 lg:items-center">
               <div className="lg:col-span-7">
                 <h2 className="text-2xl font-medium tracking-[-.015em] text-ink">Connect the payment provider you already use</h2>
-                <p className="mt-3 text-[15px] leading-7 text-ink-2">Live activation depends on merchant credentials, provider-side checks and successful verification. Confirm the setup available for your business during onboarding.</p>
+                <p className="mt-3 text-[15px] leading-7 text-ink-2">The money comes to your own account, and ZAREF takes 0%. We help you connect it.</p>
               </div>
               <ul className="grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-line bg-line lg:col-span-5">
                 {providers.map((name) => (

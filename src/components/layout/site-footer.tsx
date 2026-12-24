@@ -51,7 +51,7 @@ export function SiteFooter() {
         </div>
         <div className="flex flex-col gap-2 pt-6 font-mono text-xs text-night-ink-3 sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} {siteConfig.company.name}. {siteConfig.name} is a product by {siteConfig.company.name}.</p>
-          <p>Made for Indian product businesses</p>
+          <p>0% commission on your sales</p>
         </div>
       </div>
     </footer>

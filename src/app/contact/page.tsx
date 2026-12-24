@@ -32,8 +32,8 @@ export default function ContactPage() {
       <main>
         <PageHero
           label="Contact"
-          title="Talk to the ZAREF team"
-          lead="Tell us what you sell and how you sell today. We will help you choose a plan and get your store set up."
+          title="Tell us what you sell. We will help you start."
+          lead="Send a few details. Our team helps you choose a plan and get your store set up."
         />
         <section className="py-16 sm:py-24">
           <div className="mx-auto grid max-w-310 gap-12 px-4 sm:px-8 lg:grid-cols-12 lg:gap-12">

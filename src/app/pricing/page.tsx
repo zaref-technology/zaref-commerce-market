@@ -32,12 +32,12 @@ export default function PricingPage() {
       <main>
         <PageHero
           label="Pricing"
-          title={data.plans.length === 1 ? "One plan with everything your store needs" : "Pick a plan for the size of your store"}
+          title={data.plans.length === 1 ? "One plan with everything your store needs" : "One fixed price. No commission on your sales."}
           lead={
             <>
               {startingPrice && `Plans start at ${startingPrice} per month. `}
               {data.plans.length > 1
-                ? "Every plan includes your branded storefront and merchant workspace. Choose based on your catalogue size, order volume and team size."
+                ? "Every plan includes your branded storefront and merchant workspace. Sell more and your plan price stays the same, up to its order limit."
                 : "Your branded storefront and the merchant workspace, with everything below included. Prices are in rupees."}
               {trial && (
                 <span className="mt-4 block text-base text-ink">
@@ -72,7 +72,7 @@ export default function PricingPage() {
             <SectionIntro
               id="costs-title"
               split
-              title="What else you pay, and to whom"
+              title="No hidden charges. Here is what else you pay."
               lead="Services you connect charge you directly, on your own account with them, separately from your ZAREF plan."
             />
             <ul className="mt-12 grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
