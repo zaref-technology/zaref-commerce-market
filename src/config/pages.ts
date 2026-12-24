@@ -35,6 +35,16 @@ export const pages = {
     title: "Free Shipping Cost Calculator for India | ZAREF Commerce",
     description: "Compare India Post Parcel and Speed Post charges by PIN code and weight. Enter pick-up and delivery PINs to estimate base postage in India before GST.",
   },
+  "/cod-return-calculator": {
+    label: "COD return calculator",
+    title: "COD Return (RTO) Loss Calculator | ZAREF Commerce",
+    description: "Work out what returned cash on delivery parcels cost you each month. Enter your orders, return rate, courier and packing costs. Free, with no sign-up.",
+  },
+  "/compare/shopify": {
+    label: "ZAREF and Shopify",
+    title: "Shopify Alternative with 0% Commission | ZAREF Commerce",
+    description: "Compare ZAREF Commerce and Shopify on fees, plan prices, free trial, apps and help. Move the slider to see what each one takes from your sales.",
+  },
   "/pricing": {
     label: "Pricing",
     title: "Ecommerce Plans & Pricing in India | ZAREF Commerce",

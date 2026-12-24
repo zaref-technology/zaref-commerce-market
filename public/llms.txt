@@ -29,6 +29,14 @@ ZAREF Commerce is a product by ZAREF (https://www.zaref.in), a software company 
 
 The [shipping cost calculator for India](https://zarefcommerce.in/shipping-calculator) compares India Post Parcel and Speed Post retail base postage using pick-up and delivery PIN codes and chargeable weight in grams. No merchant login is required. It uses published tariffs and a local postal directory. Estimates may be ranges and exclude GST and optional services. For courier booking in the merchant workspace, see [shipping integrations](https://zarefcommerce.in/integrations#shipping).
 
+## COD return calculator
+
+The [COD return cost calculator](https://zarefcommerce.in/cod-return-calculator) works out what returned cash on delivery (RTO) parcels cost a seller each month: returned parcels multiplied by courier cost out, courier cost back and packing.
+
+## Comparison with Shopify
+
+[ZAREF Commerce and Shopify](https://zarefcommerce.in/compare/shopify) compares fees, prices, trial, apps and help, with the date Shopify's prices were checked. ZAREF takes 0% of each sale. Shopify adds a fee when a store uses another payment provider.
+
 ## What the platform covers
 
 - Branded storefront, homepage sections, pages, navigation, header and footer content.
