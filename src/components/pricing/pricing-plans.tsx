@@ -49,7 +49,6 @@ function PlanCard({ plan, period, gstBps }: { plan: PublicPlan; period: Period; 
     <li className={cn("relative flex flex-col rounded-2xl border p-6 sm:p-7", plan.featured ? "border-accent/50 bg-raised" : "border-line-strong bg-card")}>
       <div className="flex items-start justify-between gap-3">
         <h2 className="text-xl font-medium text-ink">{plan.name}</h2>
-        {plan.featured && <span className="flex h-6 shrink-0 items-center rounded-md bg-brand px-2 text-xs font-medium text-white">Most popular</span>}
       </div>
       {plan.description && <p className="mt-2 min-h-12 text-sm leading-6 text-ink-2">{plan.description}</p>}
 

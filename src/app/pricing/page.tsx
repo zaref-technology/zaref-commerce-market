@@ -1,5 +1,6 @@
 import { PageSchema } from "@/components/page-schema";
 import { pageMetadata, startingPrice } from "@/config/pages";
+import Link from "next/link";
 import { CreditCard, MessageCircle, Sparkles, Truck } from "lucide-react";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
@@ -8,6 +9,7 @@ import { PageHero } from "@/components/marketing/page-hero";
 import { SectionIntro } from "@/components/marketing/section-intro";
 import { PlanComparison } from "@/components/pricing/plan-comparison";
 import { PricingPlans } from "@/components/pricing/pricing-plans";
+import { buttonVariants } from "@/components/ui/button";
 import { siteConfig } from "@/config/site";
 import { limitValue } from "@/data/plan-labels";
 import { pricing as data } from "@/data/plans";
@@ -32,12 +34,12 @@ export default function PricingPage() {
       <main>
         <PageHero
           label="Pricing"
-          title={data.plans.length === 1 ? "One plan with everything your store needs" : "Pick a plan for the size of your store"}
+          title={data.plans.length === 1 ? "One plan with everything your store needs" : "One fixed price. No commission on your sales."}
           lead={
             <>
               {startingPrice && `Plans start at ${startingPrice} per month. `}
               {data.plans.length > 1
-                ? "Every plan includes your branded storefront and merchant workspace. Choose based on your catalogue size, order volume and team size."
+                ? "Every plan includes your branded storefront and merchant workspace. Sell more and your plan price stays the same, up to its order limit."
                 : "Your branded storefront and the merchant workspace, with everything below included. Prices are in rupees."}
               {trial && (
                 <span className="mt-4 block text-base text-ink">
@@ -53,6 +55,20 @@ export default function PricingPage() {
         <section aria-label="Plans" className="py-16 sm:py-20">
           <div className="mx-auto max-w-310 px-4 sm:px-8">
             <PricingPlans plans={data.plans} gstBps={data.gstBps} />
+            <div className="mt-4 flex flex-col gap-6 rounded-2xl border border-line-strong bg-card p-6 sm:p-7 md:flex-row md:items-center md:justify-between">
+              <div>
+                <h2 className="text-xl font-medium text-ink">B2B and custom</h2>
+                <p className="mt-2 max-w-[36rem] text-sm leading-6 text-ink-2">Selling to dealers, or need something a plan does not cover? Our team plans it with you and agrees the price first.</p>
+              </div>
+              <Link href="/contact" className={buttonVariants({ variant: "secondary" })}>Talk to our team</Link>
+            </div>
+            <div className="mt-4 flex flex-col gap-6 rounded-2xl border border-line-strong bg-card p-6 sm:p-7 md:flex-row md:items-center md:justify-between">
+              <div>
+                <h2 className="text-xl font-medium text-ink">Thinking about Shopify?</h2>
+                <p className="mt-2 max-w-[36rem] text-sm leading-6 text-ink-2">Put in your monthly online sales and see the fee each one takes.</p>
+              </div>
+              <Link href="/compare/shopify" className={buttonVariants({ variant: "secondary" })}>Compare the fees</Link>
+            </div>
           </div>
         </section>
 
@@ -72,7 +88,7 @@ export default function PricingPage() {
             <SectionIntro
               id="costs-title"
               split
-              title="What else you pay, and to whom"
+              title="No hidden charges. Here is what else you pay."
               lead="Services you connect charge you directly, on your own account with them, separately from your ZAREF plan."
             />
             <ul className="mt-12 grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">

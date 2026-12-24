@@ -12,7 +12,7 @@ export const startingPrice = monthly.length
 export const pages = {
   "/": {
     label: "Home",
-    title: "Ecommerce Platform for Indian Brands | ZAREF Commerce",
+    title: "Ecommerce Platform for Brands & Retailers | ZAREF Commerce",
     description: siteConfig.description,
   },
   "/features": {
@@ -22,8 +22,8 @@ export const pages = {
   },
   "/solutions": {
     label: "Solutions",
-    title: "Ecommerce for D2C Brands & Retailers | ZAREF Commerce",
-    description: "See how Indian D2C brands, independent retailers and growing teams can launch a branded store, import stock and manage online orders together.",
+    title: "D2C, B2B & Custom Ecommerce Solutions | ZAREF Commerce",
+    description: "See how D2C brands, retailers and wholesalers sell online with ZAREF Commerce, from a branded store to dealer ordering and custom builds.",
   },
   "/integrations": {
     label: "Integrations",
@@ -35,6 +35,31 @@ export const pages = {
     title: "Free Shipping Cost Calculator for India | ZAREF Commerce",
     description: "Compare India Post Parcel and Speed Post charges by PIN code and weight. Enter pick-up and delivery PINs to estimate base postage in India before GST.",
   },
+  "/cod-return-calculator": {
+    label: "COD return calculator",
+    title: "COD Return (RTO) Loss Calculator | ZAREF Commerce",
+    description: "Work out what returned cash on delivery parcels cost you each month. Enter your orders, return rate, courier and packing costs. Free, with no sign-up.",
+  },
+  "/compare/shopify": {
+    label: "ZAREF and Shopify",
+    title: "Shopify Alternative with 0% Commission | ZAREF Commerce",
+    description: "Compare ZAREF Commerce and Shopify on fees, plan prices, free trial, apps and help. Move the slider to see what each one takes from your sales.",
+  },
+  "/industries/fashion": {
+    label: "Fashion",
+    title: "Online Store for Clothing Brands | ZAREF Commerce",
+    description: "Open an online store for your clothing brand. Give every size and colour its own stock, launch new drops and sell on Instagram from one place.",
+  },
+  "/industries/food": {
+    label: "Food",
+    title: "Online Store for Food Brands | ZAREF Commerce",
+    description: "Open an online store for food and natural products. Choose the PIN codes you deliver to, sell pack sizes and gift boxes, and take UPI or COD.",
+  },
+  "/blog": {
+    label: "Blog",
+    title: "Guides for Selling Online | ZAREF Commerce",
+    description: "Short, practical guides for online sellers: opening a store, cutting cash on delivery returns, and WhatsApp messages you can copy.",
+  },
   "/pricing": {
     label: "Pricing",
     title: "Ecommerce Plans & Pricing in India | ZAREF Commerce",
@@ -42,8 +67,8 @@ export const pages = {
   },
   "/about": {
     label: "About",
-    title: "About ZAREF Commerce | Built for Indian Businesses",
-    description: "Learn why ZAREF built an ecommerce platform that brings the online storefront, product catalogue, stock and orders together for Indian merchants.",
+    title: "About ZAREF Commerce | Who Builds It and Why",
+    description: "Learn why ZAREF built an ecommerce platform that brings the online storefront, product catalogue, stock and orders together for merchants.",
   },
   "/contact": {
     label: "Contact",

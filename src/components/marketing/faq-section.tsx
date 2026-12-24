@@ -5,15 +5,21 @@ import { Plus } from "lucide-react";
 import { siteConfig } from "@/config/site";
 
 const faqs = [
-  { question: "What is ZAREF Commerce?", answer: "ZAREF Commerce is an ecommerce platform for Indian businesses. You can build a store on your own domain and manage products, payments, stock, orders and shipping from one workspace." },
+  { question: "What is ZAREF Commerce?", answer: "ZAREF Commerce is an ecommerce platform for businesses that sell products. You can build a store on your own domain and manage products, payments, stock, orders and shipping from one workspace." },
   { question: "Who is ZAREF Commerce designed for?", answer: "ZAREF Commerce is designed for D2C brands, independent retailers and teams moving from in-store or chat-based sales to their own online store." },
   {
     question: "How much does ZAREF Commerce cost?",
-    answer: `${startingPrice ? `Plans start at ${startingPrice} per month. ` : ""}Choose a plan based on your catalogue size, monthly orders and team size. Your payment gateway, courier and messaging providers charge separately.`,
+    answer: `${startingPrice ? `Plans start at ${startingPrice} per month. ` : ""}ZAREF takes no commission on your sales. Your payment gateway, courier and messaging providers charge separately.`,
     link: { href: "/pricing", label: "Compare plans and prices" },
   },
+  {
+    question: "Do you build B2B and custom stores?",
+    answer: "Yes, together with our team. Tell us how your dealers order or how your business works, and we agree the scope and price with you before any work starts.",
+    link: { href: "/contact", label: "Talk to the team" },
+  },
+  { question: "Which countries do you support?", answer: "We serve merchants in India today. If you sell somewhere else, tell us where and we will tell you what is ready.", link: { href: "/contact", label: "Tell us where you sell" } },
   { question: "Can I manage product variants, bundles and collections?", answer: "Yes. The catalogue includes product details, images, categories, brands, attributes, variants, bundles and collections. CSV-based bulk catalogue workflows are also available." },
-  { question: "Which payment providers can I connect?", answer: "Razorpay, Cashfree Payments, PayU and Stripe, through your own account. Live checkout needs valid credentials, a verified connection and webhook, and merchant approval. PhonePe, Paytm and Snapmint are coming soon." },
+  { question: "Which payment providers can I connect?", answer: "Razorpay, Cashfree Payments, PayU and Stripe, through your own account, so the money comes to you. We help you connect it. PhonePe, Paytm and Snapmint are coming soon." },
   { question: "Can I configure shipping and cash on delivery?", answer: "Yes. Set shipping charges, free-shipping thresholds, delivery pincodes and cash-on-delivery rules, including fees and order limits. The COD confirmation app asks cash-on-delivery buyers to confirm by WhatsApp or SMS before you ship." },
   { question: "Can ZAREF book couriers and print labels?", answer: "Yes. Connect your Shiprocket, Delhivery or iThink Logistics account to compare prices, print labels, book pickups and track parcels. Blue Dart, DTDC, Xpressbees and Shipway are coming soon. You can still dispatch by hand with a courier name and tracking number." },
   {

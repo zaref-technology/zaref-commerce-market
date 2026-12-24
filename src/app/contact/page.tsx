@@ -18,6 +18,9 @@ const channels = [
   { icon: Mail, label: "Email", value: contact.email, href: emailLink("ZAREF Commerce enquiry"), external: false },
 ];
 
+/** Read when the page is built: with an address for leads, the form saves each enquiry. */
+const savesEnquiries = Boolean(process.env.LEADS_WEBHOOK_URL);
+
 const before = [
   { label: "See the plans and prices", href: "/pricing" },
   { label: "Read how setup works", href: "/docs" },
@@ -32,16 +35,16 @@ export default function ContactPage() {
       <main>
         <PageHero
           label="Contact"
-          title="Talk to the ZAREF team"
-          lead="Tell us what you sell and how you sell today. We will help you choose a plan and get your store set up."
+          title="Tell us what you sell. We will help you start."
+          lead="Send a few details. Our team helps you choose a plan and get your store set up."
         />
         <section className="py-16 sm:py-24">
           <div className="mx-auto grid max-w-310 gap-12 px-4 sm:px-8 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-7">
               <h2 className="text-xl font-medium text-ink">Send an enquiry</h2>
-              <p className="mt-2 text-[15px] leading-6 text-ink-2">A few details, and your message is ready to send on WhatsApp or by email.</p>
+              <p className="mt-2 text-[15px] leading-6 text-ink-2">{savesEnquiries ? "A few details, and our team will message you." : "A few details, and your message is ready to send on WhatsApp or by email."}</p>
               <div className="mt-6">
-                <EnquiryForm />
+                <EnquiryForm save={savesEnquiries} />
               </div>
             </div>
 

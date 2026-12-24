@@ -1,13 +1,13 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { BrandScene, RetailScene, TeamScene } from "@/components/marketing/audience-scenes";
+import { BrandScene, CustomScene, DealerScene } from "@/components/marketing/audience-scenes";
 import { SectionIntro } from "@/components/marketing/section-intro";
 
 /** Who ZAREF is for, each shown with the part of the workspace they lean on most. */
 const audiences = [
-  { title: "Product-led brands", description: "A store at your own address, in a theme that fits your brand, for fashion, beauty, home, food, books and more.", Scene: BrandScene },
-  { title: "Retailers moving online", description: "Bring an existing product list in from a spreadsheet, then run stock and orders from one place.", Scene: RetailScene },
-  { title: "Growing commerce teams", description: "Give each person one role, so they see and change only the work they handle.", Scene: TeamScene },
+  { title: "D2C brands", description: "Your own store and your own customers, not a marketplace’s.", Scene: BrandScene },
+  { title: "B2B and wholesale", description: "Dealers order without calling you. Planned and built with our team.", Scene: DealerScene },
+  { title: "Custom commerce", description: "Portals, apps and links to the tools you already run, built by ZAREF.", Scene: CustomScene },
 ];
 
 export function SolutionsSection() {
@@ -17,10 +17,10 @@ export function SolutionsSection() {
         <SectionIntro
           id="solutions-title"
           split
-          title="For anyone with products to sell and a brand to build"
+          title="However you sell, start here"
           lead={
             <>
-              Whether you are starting a brand, moving a shop online or growing a team, the same workspace fits.
+              Open a D2C store yourself, or plan a B2B or custom build with our team.
               <Link href="/solutions" className="mt-4 flex w-fit items-center gap-1.5 font-medium text-accent transition-colors duration-150 hover:text-accent-strong">
                 How each business uses ZAREF <ArrowRight size={16} strokeWidth={1.5} />
               </Link>

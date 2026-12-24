@@ -1,8 +1,17 @@
 # ZAREF Commerce
 
-> ZAREF Commerce is a commerce platform for Indian product businesses, where merchants can build a store on their own domain and manage products, stock, orders, payments, GST invoices and shipping.
+> ZAREF Commerce is a commerce platform for businesses that sell products, where merchants can build a store on their own domain and manage products, stock, orders, payments, GST invoices and shipping.
 
 ZAREF Commerce is a product by ZAREF (https://www.zaref.in), a software company that builds custom software, web and mobile applications and business systems.
+
+## Key facts (checked 24 December 2026)
+
+- What it is: a hosted ecommerce platform for D2C brands and retailers. B2B and custom stores are built with the ZAREF team.
+- Price: Starter ₹1,999 a month (up to 300 orders a month and 1,500 products). Growth ₹4,499 a month (up to 1,000 orders a month and 5,000 products). Paying yearly costs 15% less.
+- Commission: 0% of each sale. Payment gateways, couriers and messaging providers charge separately.
+- Trial: 14 days, no card.
+- Suits: brands and retailers in India that sell regularly and take UPI, cards and cash on delivery.
+- Does not suit: physical shop billing (no point of sale), sellers outside India today, or stores with almost only cash on delivery orders that want the lowest plan price.
 
 ## Canonical websites
 
@@ -17,9 +26,9 @@ ZAREF Commerce is a product by ZAREF (https://www.zaref.in), a software company 
 
 - [Platform overview](https://zarefcommerce.in/) introduces the storefront and merchant workspace.
 - [Features](https://zarefcommerce.in/features) lists tools for catalogues, orders, customer support and reporting.
-- [Business solutions](https://zarefcommerce.in/solutions) covers Indian D2C brands, retailers and growing teams.
+- [Business solutions](https://zarefcommerce.in/solutions) covers D2C brands, retailers and growing teams.
 - [Integrations](https://zarefcommerce.in/integrations) separates available providers from those marked coming soon.
-- [Pricing](https://zarefcommerce.in/pricing) lists current INR prices, billing periods, plan limits and separate provider charges.
+- [Pricing](https://zarefcommerce.in/pricing) lists current INR prices, billing periods, plan limits and separate provider charges. ZAREF takes no commission on sales.
 - [About ZAREF Commerce](https://zarefcommerce.in/about) explains who builds the platform.
 - [Store setup guide](https://zarefcommerce.in/docs) includes a Hindi walkthrough and a pre-launch checklist.
 - [Contact the team](https://zarefcommerce.in/contact) for plan selection and help opening a merchant account.
@@ -28,6 +37,22 @@ ZAREF Commerce is a product by ZAREF (https://www.zaref.in), a software company 
 ## Free shipping calculator
 
 The [shipping cost calculator for India](https://zarefcommerce.in/shipping-calculator) compares India Post Parcel and Speed Post retail base postage using pick-up and delivery PIN codes and chargeable weight in grams. No merchant login is required. It uses published tariffs and a local postal directory. Estimates may be ranges and exclude GST and optional services. For courier booking in the merchant workspace, see [shipping integrations](https://zarefcommerce.in/integrations#shipping).
+
+## COD return calculator
+
+The [COD return cost calculator](https://zarefcommerce.in/cod-return-calculator) works out what returned cash on delivery (RTO) parcels cost a seller each month: returned parcels multiplied by courier cost out, courier cost back and packing.
+
+## Comparison with Shopify
+
+[ZAREF Commerce and Shopify](https://zarefcommerce.in/compare/shopify) compares fees, prices, trial, apps and help, with the date Shopify's prices were checked. ZAREF takes 0% of each sale. Shopify adds a fee on sales paid through another payment provider, but not on cash on delivery. Shopify Basic can cost less for stores with mostly cash on delivery orders.
+
+## B2B, custom and industries
+
+- [Solutions](https://zarefcommerce.in/solutions) covers D2C, B2B and wholesale, and custom commerce. B2B and custom stores are planned and built with the ZAREF team; they are not self-service features.
+- Industry pages: [fashion](https://zarefcommerce.in/industries/fashion), [food](https://zarefcommerce.in/industries/food). The stores shown there are samples, not customers.
+- [What an ecommerce platform costs in India](https://zarefcommerce.in/blog/ecommerce-platform-cost-india): a worked monthly example with fees and order limits.
+- [Dealer ordering checklist](https://zarefcommerce.in/blog/b2b-dealer-ordering-checklist): what to decide before taking B2B orders online.
+- [Blog](https://zarefcommerce.in/blog): short guides for online sellers.
 
 ## What the platform covers
 
@@ -59,7 +84,7 @@ Shipping rules can be configured. Couriers can be booked through Shiprocket, Del
 
 ## Merchant onboarding
 
-Merchant workspaces are currently provisioned with the ZAREF team. Public self-service signup is not the standard access path. Existing merchants can sign in at https://merchant.zarefcommerce.in/login.
+Merchants can start a 14-day free trial at https://merchant.zarefcommerce.in/signup with no card, or ask the ZAREF team for help with setup. Existing merchants can sign in at https://merchant.zarefcommerce.in/login.
 
 ## Important product boundaries
 
@@ -73,5 +98,5 @@ Merchant workspaces are currently provisioned with the ZAREF team. Public self-s
 
 - Product name: ZAREF Commerce
 - Organisation/brand: ZAREF
-- Primary market context: Indian product businesses, D2C brands and independent retailers.
+- Audience: D2C brands, independent retailers and growing teams. Merchants are currently served in India, with prices in INR.
 - Canonical public domain: https://zarefcommerce.in/

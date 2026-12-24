@@ -9,7 +9,7 @@ export function HeroSection() {
     <section aria-labelledby="hero-title" className="relative isolate overflow-hidden bg-night text-white">
       <HeroFilm>
         <p className="rise mt-5 max-w-[29rem] text-base leading-[1.5] text-pretty text-white/90 [--i:1] sm:mt-6 sm:text-xl">
-          Build your online store with ZAREF Commerce. Manage payments, GST invoices and shipping across India in one place.
+          Your own online store, with payments, invoices and shipping in one place. We take 0% of every sale.
         </p>
         <div className="rise mt-7 flex flex-wrap items-center gap-x-3 gap-y-3 [--i:2] min-[365px]:gap-x-5 sm:mt-9 sm:gap-x-8">
           <Link

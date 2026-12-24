@@ -1,10 +1,11 @@
 import type { ReactNode } from "react";
-import { FileSpreadsheet, Globe, Lock } from "lucide-react";
+import { Check, FileSpreadsheet, Globe, Lock } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 /*
  * One small piece of the real workspace for each kind of business, in one shared style.
  * Wording follows the merchant app: theme names, "Import products", and the four team roles.
+ * DealerScene and CustomScene illustrate work the ZAREF team builds with a merchant, not screens in the merchant app.
  */
 
 function Frame({ children, className }: { children: ReactNode; className?: string }) {
@@ -117,6 +118,67 @@ export function TeamScene({ className }: { className?: string }) {
           ))}
         </ul>
         <p className="mt-3 border-t border-line pt-3 text-xs leading-5 text-ink-2">Editor: products and stock. Can see orders but not pack, ship or cancel them.</p>
+      </div>
+    </Frame>
+  );
+}
+
+const dealerLines = [
+  { name: "Linen shirt", quantity: "120", total: "50,400" },
+  { name: "Canvas tote", quantity: "80", total: "14,400" },
+  { name: "Cushion cover", quantity: "60", total: "9,600" },
+];
+
+/** A dealer's bulk order at their own prices. */
+export function DealerScene({ className }: { className?: string }) {
+  return (
+    <Frame className={className}>
+      <div className="w-full rounded-xl border border-line-strong bg-card p-4">
+        <div className="flex items-center justify-between gap-3">
+          <p className="truncate text-sm font-medium text-ink">Northside Retail</p>
+          <span className="shrink-0 rounded-md bg-accent-soft px-1.5 py-0.5 text-xs text-accent">Dealer prices</span>
+        </div>
+        <ul className="mt-4 divide-y divide-line border-t border-line">
+          {dealerLines.map((line) => (
+            <li key={line.name} className="flex h-9 items-center justify-between gap-3 text-xs">
+              <span className="truncate text-ink">{line.name}</span>
+              <span className="flex shrink-0 gap-4 font-mono tabular-nums text-ink-2">
+                <span className="text-ink-3">{line.quantity}</span>
+                <span className="w-12 text-right">{line.total}</span>
+              </span>
+            </li>
+          ))}
+        </ul>
+        <p className="flex h-9 items-center justify-between border-t border-line-strong text-xs font-medium text-ink">
+          Total <span className="font-mono tabular-nums">74,400</span>
+        </p>
+      </div>
+    </Frame>
+  );
+}
+
+const links = [
+  { name: "Dealer portal", note: "Orders in" },
+  { name: "Warehouse", note: "Stock updated" },
+  { name: "Accounts", note: "Invoice sent" },
+  { name: "Mobile app", note: "Owner notified" },
+];
+
+/** Systems built around one business, passing an order along. */
+export function CustomScene({ className }: { className?: string }) {
+  return (
+    <Frame className={className}>
+      <div className="w-full rounded-xl border border-line-strong bg-card p-4">
+        <p className="text-sm font-medium text-ink">Your workflow</p>
+        <ul className="mt-3 space-y-1.5">
+          {links.map((link) => (
+            <li key={link.name} className="flex h-9 items-center gap-2.5 rounded-lg bg-raised px-3 text-xs">
+              <Check size={14} strokeWidth={1.75} className="shrink-0 text-accent" aria-hidden="true" />
+              <span className="flex-1 truncate text-ink">{link.name}</span>
+              <span className="text-ink-3">{link.note}</span>
+            </li>
+          ))}
+        </ul>
       </div>
     </Frame>
   );

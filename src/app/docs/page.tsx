@@ -17,13 +17,13 @@ const steps = [
     : { title: "Arrange merchant workspace access", text: "Contact the ZAREF team to set up a merchant account. Once you have access, sign in to the merchant workspace to add your store details." },
   { title: "Set up your storefront", text: "Add your store name and logo, choose a theme and arrange the collections, pages and menus shoppers will see." },
   { title: "Organise your catalogue and stock", text: "Add products and images, organise categories and collections, configure variants or bundles, and review inventory." },
-  { title: "Configure checkout and fulfilment", text: "Set delivery and COD rules. Configure a supported payment provider and complete the required credential, connection and webhook verification before live activation." },
+  { title: "Configure checkout and fulfilment", text: "Set delivery and COD rules. Then connect your payment provider. We help you if you get stuck." },
 ];
 
 const checks = [
   "Confirm product details, prices, stock and storefront content",
   "Review shipping charges, delivery pincodes, COD fees and order limits",
-  "Complete payment provider credentials, connection and webhook verification",
+  "Place a test order to check that payments work",
   "Check order, dispatch and customer communication workflows with your team",
 ];
 

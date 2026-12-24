@@ -15,8 +15,8 @@ export function OrderUpdatesSection() {
         <div className="lg:col-span-6">
           <SectionIntro
             id="updates-title"
-            title="Every step of the order, on the buyer’s WhatsApp"
-            lead="When an order changes, the buyer hears about it straight away: on WhatsApp from your own business number, by SMS or by email. Cash on delivery buyers confirm before you ship, so fewer parcels come back."
+            title="Fewer fake orders. Less money lost on returns."
+            lead="Cash on delivery buyers confirm on WhatsApp before you pack. After that they get every update from your own number, so they do not have to call and ask."
           />
           <ul className="mt-10 grid grid-cols-2 gap-x-6 border-t border-line-strong" aria-label="Order events with a buyer message">
             {events.map((event) => (

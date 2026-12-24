@@ -2,7 +2,7 @@ const merchantUrl = "https://merchant.zarefcommerce.in";
 
 export const siteConfig = {
   name: "ZAREF Commerce",
-  description: "Build an online store for your brand in India. Manage products, stock, payments, GST invoices, cash on delivery and shipping with ZAREF Commerce.",
+  description: "Build your own online store with ZAREF Commerce. Manage products, stock, payments, invoices and shipping in one place, with 0% commission on sales.",
   url: "https://zarefcommerce.in",
   merchantUrl,
   merchantLoginUrl: `${merchantUrl}/login`,
@@ -12,7 +12,7 @@ export const siteConfig = {
    * While it is off, new merchants are set up with the ZAREF team and the site says so.
    * Turn this on only when sign-up is open in production: every primary call to action follows it.
    */
-  selfServeSignup: false,
+  selfServeSignup: true,
   locale: "en_IN",
   /** The company behind the product. */
   company: { name: "ZAREF", url: "https://www.zaref.in" },

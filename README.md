@@ -4,7 +4,7 @@ The public marketing and discovery website for ZAREF Commerce.
 
 ## Domain boundaries
 - `zarefcommerce.in`: Public marketing pages, SEO content, product education and future free tools.
-- `merchant.zarefcommerce.in`: Separate merchant application. Login and account CTAs redirect to this application. Merchant accounts are provisioned by ZAREF; the public site does not advertise self-service signup.
+- `merchant.zarefcommerce.in`: Separate merchant application. Login and account CTAs redirect to this application. The public site links to the 14-day free trial at `/signup`.
 - Commerce Core remains a separate API backend. This repository does not contain merchant authentication, dashboard features or commerce business logic.
 
 ## Stack
@@ -90,3 +90,11 @@ Retail rate tables and their official sources are in `src/lib/shipping.ts`. The 
 Keep public routes, titles and descriptions in `src/config/pages.ts`. Each page uses the same path for `pageMetadata` and `PageSchema`. The sitemap uses that list. Update `public/llms.txt` when routes or product capabilities change.
 
 The site shares the 1200 × 630 JPEG in `src/assets/zaref-commerce.jpg` at `/opengraph-image`. The image uses the first frame of the “Choosing clothes” clip credited above, the ZAREF logo and the homepage tagline. Only the shipping calculator uses `/shipping-calculator/opengraph-image`. After a production build, check the generated HTML and both image responses in `.next/server/app`. The preview files end in `.body` and contain JPEG and PNG data respectively.
+
+## Settings before launch
+
+- `NEXT_PUBLIC_GA_ID` turns on Google Analytics and counts trial, WhatsApp, call, email and enquiry clicks.
+- `LEADS_WEBHOOK_URL` makes the contact form save each enquiry through `/api/enquiries`. See `docs/leads-google-sheet.md` for a Google Sheet. Both are read when the site is built.
+- `src/config/legal.ts` holds the business details for `/privacy`, `/terms` and `/refund-policy`. The three pages answer 404 and stay out of the footer and sitemap until every value is filled in.
+- `src/data/shopify.ts` holds the Shopify prices on `/compare/shopify`, with the date they were checked. The cost article in `src/data/posts.ts` and the key facts in `public/llms.txt` repeat plan prices in words, so update them together.
+- `src/data/industries.ts` and `src/data/posts.ts` hold the industry pages and blog articles.

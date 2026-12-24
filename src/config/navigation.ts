@@ -1,7 +1,7 @@
 import type { LucideIcon } from "lucide-react";
 import {
-  BarChart3, BookOpen, Building2, Calculator, CirclePlay, CircleHelp, CreditCard, Mail, MessageCircle, Package, PlugZap, ShoppingBag, Store, Truck, Users,
-  UsersRound, Workflow, Youtube,
+  BarChart3, BookOpen, Building2, Calculator, CirclePlay, CircleHelp, CreditCard, Mail, MessageCircle, Newspaper, Package, PlugZap, Scale, Shirt, ShoppingBag, Store, Truck, Users,
+  UsersRound, Utensils, Workflow, Youtube,
 } from "lucide-react";
 import { siteConfig } from "@/config/site";
 import { commerceFeatures } from "@/data/features";
@@ -72,16 +72,31 @@ export const navigation: readonly NavItem[] = [
             { label: "Product-led brands", href: `/solutions#${slugify("Product businesses")}`, icon: Package },
             { label: "Retailers moving online", href: `/solutions#${slugify("Independent retailers")}`, icon: Store },
             { label: "Growing commerce teams", href: `/solutions#${slugify("Growing teams")}`, icon: UsersRound },
+            { label: "B2B and wholesale", href: `/solutions#${slugify("B2B and wholesale")}`, icon: Truck },
+            { label: "Custom commerce", href: `/solutions#${slugify("Custom commerce")}`, icon: Workflow },
           ],
         },
-      ],
-      [
         {
           title: "See it working",
           links: [
             { label: "Why ZAREF Commerce?", href: "/#why-zaref", icon: Store },
             { label: "One order, start to finish", href: "/#platform", icon: Workflow },
             { label: "WhatsApp order updates", href: "/#updates", icon: MessageCircle },
+          ],
+        },
+      ],
+      [
+        {
+          title: "By industry",
+          links: [
+            { label: "Fashion", href: "/industries/fashion", icon: Shirt },
+            { label: "Food", href: "/industries/food", icon: Utensils },
+          ],
+        },
+        {
+          title: "Compare",
+          links: [
+            { label: "ZAREF and Shopify", href: "/compare/shopify", icon: Scale },
           ],
         },
       ],
@@ -117,6 +132,8 @@ export const navigation: readonly NavItem[] = [
             { label: "Getting started", href: "/docs", icon: BookOpen },
             { label: "Setup video", href: "/docs#setup-video", icon: CirclePlay, note: "2:30, in Hindi" },
             { label: "Shipping calculator", href: "/shipping-calculator", icon: Calculator },
+            { label: "COD return calculator", href: "/cod-return-calculator", icon: Calculator },
+            { label: "Blog", href: "/blog", icon: Newspaper },
             { label: "Questions and answers", href: "/#faq", icon: CircleHelp },
           ],
         },

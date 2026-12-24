@@ -49,11 +49,11 @@ export function pageGraph(path: PagePath, mainEntity?: object) {
   const url = siteConfig.url + path;
   const image = socialImage(path);
   const type = path === "/contact" ? "ContactPage" : path === "/about" ? "AboutPage" : "WebPage";
-  const calculator = path === "/shipping-calculator";
+  const calculator = path === "/shipping-calculator" || path === "/cod-return-calculator";
   const software = calculator ? {
     "@type": "WebApplication",
     "@id": url + "#calculator",
-    name: "Shipping cost calculator for India",
+    name: path === "/shipping-calculator" ? "Shipping cost calculator for India" : "COD return cost calculator",
     description,
     url,
     applicationCategory: "UtilitiesApplication",
@@ -71,7 +71,7 @@ export function pageGraph(path: PagePath, mainEntity?: object) {
     description: siteConfig.description,
     publisher,
     creator: publisher,
-    offers: path === "/pricing" ? planOffers() : undefined,
+    offers: planOffers(),
   };
 
   return {
