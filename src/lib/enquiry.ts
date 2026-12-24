@@ -1,6 +1,6 @@
-export type EnquiryFields = { name: string; phone: string; business: string; sells: string; size: string; message: string };
+export type EnquiryFields = { need: string; name: string; phone: string; business: string; sells: string; size: string; message: string };
 
-const LIMITS: Record<keyof EnquiryFields, number> = { name: 100, phone: 20, business: 120, sells: 200, size: 40, message: 800 };
+const LIMITS: Record<keyof EnquiryFields, number> = { need: 40, name: 100, phone: 20, business: 120, sells: 200, size: 40, message: 800 };
 
 /** Reads an enquiry sent to the server. Returns null when a needed answer is missing or anything is too long. */
 export function parseEnquiry(body: unknown): EnquiryFields | null {

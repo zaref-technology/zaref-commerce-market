@@ -12,6 +12,12 @@ const faqs = [
     answer: `${startingPrice ? `Plans start at ${startingPrice} per month. ` : ""}ZAREF takes no commission on your sales. Your payment gateway, courier and messaging providers charge separately.`,
     link: { href: "/pricing", label: "Compare plans and prices" },
   },
+  {
+    question: "Do you build B2B and custom stores?",
+    answer: "Yes, together with our team. Tell us how your dealers order or how your business works, and we agree the scope and price with you before any work starts.",
+    link: { href: "/contact", label: "Talk to the team" },
+  },
+  { question: "Which countries do you support?", answer: "We serve merchants in India today. If you sell somewhere else, tell us where and we will tell you what is ready.", link: { href: "/contact", label: "Tell us where you sell" } },
   { question: "Can I manage product variants, bundles and collections?", answer: "Yes. The catalogue includes product details, images, categories, brands, attributes, variants, bundles and collections. CSV-based bulk catalogue workflows are also available." },
   { question: "Which payment providers can I connect?", answer: "Razorpay, Cashfree Payments, PayU and Stripe, through your own account, so the money comes to you. We help you connect it. PhonePe, Paytm and Snapmint are coming soon." },
   { question: "Can I configure shipping and cash on delivery?", answer: "Yes. Set shipping charges, free-shipping thresholds, delivery pincodes and cash-on-delivery rules, including fees and order limits. The COD confirmation app asks cash-on-delivery buyers to confirm by WhatsApp or SMS before you ship." },

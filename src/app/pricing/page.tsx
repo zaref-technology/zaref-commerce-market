@@ -1,5 +1,6 @@
 import { PageSchema } from "@/components/page-schema";
 import { pageMetadata, startingPrice } from "@/config/pages";
+import Link from "next/link";
 import { CreditCard, MessageCircle, Sparkles, Truck } from "lucide-react";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
@@ -8,6 +9,7 @@ import { PageHero } from "@/components/marketing/page-hero";
 import { SectionIntro } from "@/components/marketing/section-intro";
 import { PlanComparison } from "@/components/pricing/plan-comparison";
 import { PricingPlans } from "@/components/pricing/pricing-plans";
+import { buttonVariants } from "@/components/ui/button";
 import { siteConfig } from "@/config/site";
 import { limitValue } from "@/data/plan-labels";
 import { pricing as data } from "@/data/plans";
@@ -53,6 +55,13 @@ export default function PricingPage() {
         <section aria-label="Plans" className="py-16 sm:py-20">
           <div className="mx-auto max-w-310 px-4 sm:px-8">
             <PricingPlans plans={data.plans} gstBps={data.gstBps} />
+            <div className="mt-4 flex flex-col gap-6 rounded-2xl border border-line-strong bg-card p-6 sm:p-7 md:flex-row md:items-center md:justify-between">
+              <div>
+                <h2 className="text-xl font-medium text-ink">B2B and custom</h2>
+                <p className="mt-2 max-w-[36rem] text-sm leading-6 text-ink-2">Selling to dealers, or need something a plan does not cover? Our team plans it with you and agrees the price first.</p>
+              </div>
+              <Link href="/contact" className={buttonVariants({ variant: "secondary" })}>Talk to our team</Link>
+            </div>
           </div>
         </section>
 

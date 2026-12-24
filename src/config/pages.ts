@@ -22,8 +22,8 @@ export const pages = {
   },
   "/solutions": {
     label: "Solutions",
-    title: "Ecommerce for D2C Brands & Retailers | ZAREF Commerce",
-    description: "See how D2C brands, independent retailers and growing teams can launch a branded store, import stock and manage online orders together.",
+    title: "D2C, B2B & Custom Ecommerce Solutions | ZAREF Commerce",
+    description: "See how D2C brands, retailers and wholesalers sell online with ZAREF Commerce, from a branded store to dealer ordering and custom builds.",
   },
   "/integrations": {
     label: "Integrations",
@@ -44,6 +44,26 @@ export const pages = {
     label: "ZAREF and Shopify",
     title: "Shopify Alternative with 0% Commission | ZAREF Commerce",
     description: "Compare ZAREF Commerce and Shopify on fees, plan prices, free trial, apps and help. Move the slider to see what each one takes from your sales.",
+  },
+  "/compare/dukaan": {
+    label: "ZAREF and Dukaan",
+    title: "Dukaan Alternative with No Order Fees | ZAREF Commerce",
+    description: "Compare a full year on ZAREF Commerce and Dukaan, plan price and order fees together. Put in your own orders to see which one costs you less.",
+  },
+  "/industries/fashion": {
+    label: "Fashion",
+    title: "Online Store for Clothing Brands | ZAREF Commerce",
+    description: "Open an online store for your clothing brand. Give every size and colour its own stock, launch new drops and sell on Instagram from one place.",
+  },
+  "/industries/food": {
+    label: "Food",
+    title: "Online Store for Food Brands | ZAREF Commerce",
+    description: "Open an online store for food and natural products. Choose the PIN codes you deliver to, sell pack sizes and gift boxes, and take UPI or COD.",
+  },
+  "/blog": {
+    label: "Blog",
+    title: "Guides for Selling Online | ZAREF Commerce",
+    description: "Short, practical guides for online sellers: opening a store, cutting cash on delivery returns, and WhatsApp messages you can copy.",
   },
   "/pricing": {
     label: "Pricing",

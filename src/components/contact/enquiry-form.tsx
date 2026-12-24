@@ -13,11 +13,12 @@ import { cn } from "@/lib/utils";
  * and nothing is sent until the visitor presses send there.
  */
 
+const NEEDS = ["An online store", "A B2B or wholesale store", "Something custom"] as const;
 const SIZES = ["Just starting", "Under 100 products", "100 to 1,000 products", "More than 1,000 products"] as const;
 
 type Errors = Partial<Record<keyof Fields, string>>;
 
-const empty: Fields = { name: "", phone: "", business: "", sells: "", size: "", message: "" };
+const empty: Fields = { need: "", name: "", phone: "", business: "", sells: "", size: "", message: "" };
 
 function check(fields: Fields, needsPhone: boolean): Errors {
   const errors: Errors = {};
@@ -33,6 +34,7 @@ export function compose(fields: Fields) {
   const details: Array<[string, string]> = [
     ["Name", fields.name],
     ["Business", fields.business],
+    ["What I need", fields.need],
     ["What I sell", fields.sells],
     ["Catalogue", fields.size],
     ["Phone", fields.phone],
@@ -136,6 +138,14 @@ export function EnquiryForm({ save = false }: { save?: boolean }) {
             {SIZES.map((size) => <option key={size} value={size}>{size}</option>)}
           </select>
         ), "Optional")}
+        <div className="sm:col-span-2">
+          {field("need", "What do you need?", (
+            <select id={`${id}-need`} value={fields.need} onChange={(e) => set("need")(e.target.value)} className={cn(control, "h-11 appearance-none bg-[url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2216%22 height=%2216%22 fill=%22none%22 stroke=%22%238590a6%22 stroke-width=%221.5%22><path d=%22m4 6 4 4 4-4%22/></svg>')] bg-[position:right_12px_center] bg-no-repeat pr-10", !fields.need && "text-ink-3")}>
+              <option value="">Choose one</option>
+              {NEEDS.map((need) => <option key={need} value={need}>{need}</option>)}
+            </select>
+          ), "Optional")}
+        </div>
         <div className="sm:col-span-2">
           {field("sells", "What do you sell?", (
             <input id={`${id}-sells`} value={fields.sells} onChange={(e) => set("sells")(e.target.value)} placeholder="Handloom kurtas and dupattas" className={cn(control, "h-11")} aria-invalid={Boolean(errors.sells)} aria-describedby={describedBy("sells")} required />

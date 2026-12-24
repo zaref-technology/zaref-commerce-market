@@ -4,7 +4,7 @@ import Link from "next/link";
 import { Check } from "lucide-react";
 import { SiteHeader } from "@/components/layout/site-header";
 import { SiteFooter } from "@/components/layout/site-footer";
-import { BrandScene, RetailScene, TeamScene } from "@/components/marketing/audience-scenes";
+import { BrandScene, CustomScene, DealerScene, RetailScene, TeamScene } from "@/components/marketing/audience-scenes";
 import { FinalCtaSection } from "@/components/marketing/final-cta-section";
 import { PageHero } from "@/components/marketing/page-hero";
 import { buttonVariants } from "@/components/ui/button";
@@ -35,6 +35,20 @@ const audiences = [
     Scene: TeamScene,
     points: ["Team members with one role each", "Sales, checkout and stock reports", "Search insights and back-in-stock requests", "Workspace assistant that drafts, you confirm", "Payments through your own account"],
   },
+  {
+    label: "B2B and wholesale",
+    title: "Let dealers order without calling you",
+    description: "Tell us your price lists, minimum quantities and approval steps. We plan the store around them and build it with you.",
+    Scene: DealerScene,
+    points: ["Prices for each dealer", "Minimum quantities and case packs", "Quotes and approvals", "Scope and price agreed first", "Built with the ZAREF team"],
+  },
+  {
+    label: "Custom commerce",
+    title: "Get the part no template covers",
+    description: "ZAREF also builds software. If you need a portal, an app or a link to another system, our own team can build it.",
+    Scene: CustomScene,
+    points: ["Dealer and customer portals", "Android and iOS apps", "CRM and follow-ups", "Links to the software you use", "Reports for owners"],
+  },
 ];
 
 export default function SolutionsPage() {
@@ -45,8 +59,8 @@ export default function SolutionsPage() {
       <main>
         <PageHero
           label="Solutions"
-          title="Online stores for brands, retailers and growing teams"
-          lead={`Start a D2C brand on your own domain, bring an existing shop online or share order fulfilment across a team.${siteConfig.selfServeSignup ? "" : " Merchant access is set up with the ZAREF team."}`}
+          title="Online stores for D2C, B2B and custom selling"
+          lead={`Start a D2C brand on your own domain, bring an existing shop online, or plan a B2B or custom build with our team.${siteConfig.selfServeSignup ? "" : " Merchant access is set up with the ZAREF team."}`}
           actions={<Link href={startAction.href} className={buttonVariants({ size: "lg" })}>{startAction.label}</Link>}
         />
         <section className="py-16 sm:py-24">

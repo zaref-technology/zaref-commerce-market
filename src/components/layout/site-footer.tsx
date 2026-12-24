@@ -6,7 +6,9 @@ import { siteConfig } from "@/config/site";
 const groups = [
   { title: "Platform", links: [{ label: "Overview", href: "/#platform" }, { label: "Features", href: "/features" }, { label: "Solutions", href: "/solutions" }, { label: "Integrations", href: "/integrations" }, { label: "Pricing", href: "/pricing" }] },
   { title: "Company", links: [{ label: "About", href: "/about" }, { label: "Contact", href: "/contact" }, { label: "Getting started", href: "/docs" }, { label: "ZAREF", href: siteConfig.company.url }] },
-  { title: "Merchants", links: [{ label: "Shipping calculator", href: "/shipping-calculator" }, { label: "COD return calculator", href: "/cod-return-calculator" }, { label: "ZAREF and Shopify", href: "/compare/shopify" }, { label: "Merchant login", href: siteConfig.merchantLoginUrl }] },
+  { title: "Merchants", links: [{ label: "Merchant login", href: siteConfig.merchantLoginUrl }, { label: "Blog", href: "/blog" }, { label: "COD return calculator", href: "/cod-return-calculator" }, { label: "Shipping calculator", href: "/shipping-calculator" }] },
+  { title: "Industries", links: [{ label: "Fashion", href: "/industries/fashion" }, { label: "Food", href: "/industries/food" }] },
+  { title: "Compare", links: [{ label: "ZAREF and Shopify", href: "/compare/shopify" }, { label: "ZAREF and Dukaan", href: "/compare/dukaan" }] },
   ...(legalReady ? [{ title: "Legal", links: Object.entries(legalPages).map(([href, { label }]) => ({ label, href })) }] : []),
 ];
 
