@@ -45,11 +45,6 @@ export const pages = {
     title: "Shopify Alternative with 0% Commission | ZAREF Commerce",
     description: "Compare ZAREF Commerce and Shopify on fees, plan prices, free trial, apps and help. Move the slider to see what each one takes from your sales.",
   },
-  "/compare/dukaan": {
-    label: "ZAREF and Dukaan",
-    title: "Dukaan Alternative with No Order Fees | ZAREF Commerce",
-    description: "Compare a full year on ZAREF Commerce and Dukaan, plan price and order fees together. Put in your own orders to see which one costs you less.",
-  },
   "/industries/fashion": {
     label: "Fashion",
     title: "Online Store for Clothing Brands | ZAREF Commerce",

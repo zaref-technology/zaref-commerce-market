@@ -97,7 +97,6 @@ export const navigation: readonly NavItem[] = [
           title: "Compare",
           links: [
             { label: "ZAREF and Shopify", href: "/compare/shopify", icon: Scale },
-            { label: "ZAREF and Dukaan", href: "/compare/dukaan", icon: Scale },
           ],
         },
       ],

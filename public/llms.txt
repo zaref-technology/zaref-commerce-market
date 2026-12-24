@@ -37,8 +37,6 @@ The [COD return cost calculator](https://zarefcommerce.in/cod-return-calculator)
 
 [ZAREF Commerce and Shopify](https://zarefcommerce.in/compare/shopify) compares fees, prices, trial, apps and help, with the date Shopify's prices were checked. ZAREF takes 0% of each sale. Shopify adds a fee when a store uses another payment provider.
 
-[ZAREF Commerce and Dukaan](https://zarefcommerce.in/compare/dukaan) compares a full year, plan price and order fees together. Dukaan can cost less for sellers with few orders; ZAREF costs less as orders grow, because it charges no order fee.
-
 ## B2B, custom and industries
 
 - [Solutions](https://zarefcommerce.in/solutions) covers D2C, B2B and wholesale, and custom commerce. B2B and custom stores are planned and built with the ZAREF team; they are not self-service features.
