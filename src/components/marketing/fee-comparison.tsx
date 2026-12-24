@@ -8,9 +8,9 @@ import { cn } from "@/lib/utils";
 
 const MAX_SALES = 2_000_000;
 
-/** What each platform takes from online sales in a year, as the visitor moves their own monthly sales. */
+/** What each platform takes from sales paid online (not cash on delivery) in a year, as the visitor moves their own monthly sales. */
 export function FeeComparison() {
-  const [sales, setSales] = useState(500_000);
+  const [sales, setSales] = useState(300_000);
   const [planId, setPlanId] = useState<(typeof shopify.plans)[number]["id"]>("basic");
   const plan = shopify.plans.find((item) => item.id === planId) ?? shopify.plans[0];
   const yearlyFee = Math.round((sales * 12 * plan.feePercent) / 100);
@@ -34,7 +34,7 @@ export function FeeComparison() {
       </div>
 
       <div className="mt-10 grid gap-8 border-t border-white/15 pt-8 [--color-ink-2:rgb(255_255_255/.75)] [--color-ink:#fff] lg:grid-cols-2 lg:items-end">
-        <RangeField id="monthly-sales" label="Your online sales each month" value={sales} display={rupees(sales * 100)} min={0} max={MAX_SALES} step={25_000} onChange={setSales} />
+        <RangeField id="monthly-sales" label="Sales paid online each month (UPI, cards)" value={sales} display={rupees(sales * 100)} min={0} max={MAX_SALES} step={25_000} onChange={setSales} />
         <div role="group" aria-label="Shopify plan" className="flex flex-wrap gap-2">
           {shopify.plans.map((item) => (
             <button
@@ -50,7 +50,7 @@ export function FeeComparison() {
         </div>
       </div>
       <p className="mt-8 max-w-3xl text-sm leading-6 text-white/70">
-        Shopify adds this fee when you use another payment provider. Plan prices are extra on both, and your payment provider charges its own fee on both.
+        Shopify adds this fee when buyers pay through another payment provider. It does not add it to cash on delivery. Plan prices are extra on both, and your payment provider charges its own fee on both.
       </p>
     </div>
   );

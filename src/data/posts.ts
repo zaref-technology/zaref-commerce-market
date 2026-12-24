@@ -24,6 +24,43 @@ export interface Post {
 
 export const posts: readonly Post[] = [
   {
+    slug: "ecommerce-platform-cost-india",
+    topic: "Costs",
+    title: "What does an ecommerce platform really cost in India?",
+    description: "Plan price is only one part. See how payment fees, order limits and cash on delivery change what Shopify and ZAREF Commerce cost each month.",
+    answer: "Add three things: the plan, the platform’s fee on sales paid online, and your payment provider’s fee. In our example of 500 orders a month, Shopify Basic comes to ₹7,994 and ZAREF Commerce Growth to ₹4,499, before tax and payment provider fees.",
+    date: "2026-12-24",
+    image: "/features/reports.webp",
+    sections: [
+      { title: "The four costs to add up", list: ["The plan: a fixed price each month or year.", "The platform fee: a share of each sale, on top of the plan. Some platforms charge it and some do not.", "The payment provider fee: what Razorpay, Cashfree or PayU charge. You pay this on any platform.", "Apps: extra monthly charges for things the plan leaves out."] },
+      { title: "A worked example", paragraphs: ["A brand gets 500 orders a month at ₹1,000 each, ₹5,00,000 in all. Buyers pay ₹3,00,000 of it online and the rest is cash on delivery. It uses its own Indian payment provider. Prices were checked on 24 December 2026, before tax."], table: [["Shopify Basic plan, paid monthly", "₹1,994"], ["Shopify fee, 2% of ₹3,00,000", "₹6,000"], ["Shopify Basic in total", "₹7,994"], ["ZAREF Commerce Growth plan, paid monthly", "₹4,499"], ["ZAREF fee on sales", "₹0"], ["ZAREF Commerce in total", "₹4,499"]] },
+      { title: "When Shopify costs less", paragraphs: ["Shopify does not add its fee to cash on delivery. If nearly all your orders are COD, Shopify Basic at ₹1,994 is cheaper than ZAREF Growth at ₹4,499.", "Against the Growth plan, the point where they cost the same is about ₹1,25,000 a month paid online. Below that Shopify Basic is cheaper. Above it, ZAREF is."] },
+      { title: "Check the order limit", paragraphs: ["ZAREF Commerce plans have an order limit: 300 a month on Starter and 1,000 on Growth. Count your orders in your busiest month, not an average one. Shopify lists no order limit on its pricing page."] },
+      { title: "Questions to ask any platform", list: ["Do you take a share of each sale? Does it change with my payment provider?", "Is cash on delivery charged the same way?", "What happens when I cross the order limit?", "Which apps will I need, and what does each one cost?", "Can I export my products, customers and orders if I leave?"] },
+      { title: "Who wrote this", paragraphs: ["We make ZAREF Commerce, so we are not neutral. The Shopify figures come from its India pricing page and help centre, and you can check each one there."] },
+    ],
+    next: { href: "/compare/shopify", label: "Try it with your own sales" },
+  },
+  {
+    slug: "b2b-dealer-ordering-checklist",
+    topic: "B2B",
+    title: "Taking dealer orders online: what to decide first",
+    description: "A checklist for manufacturers and wholesalers moving dealer orders from phone and WhatsApp to an online portal: prices, minimums, credit and approvals.",
+    answer: "Before you choose software, write down who can order, what price each dealer sees, the minimum quantity, who approves an order and how dealers pay. Those five answers decide whether a ready-made plan is enough or you need a custom portal.",
+    date: "2026-12-24",
+    image: "/features/orders.webp",
+    sections: [
+      { title: "Who can order", list: ["Can anyone register, or do you approve each dealer?", "Does one dealer need several logins, for a buyer and an owner?", "Should prices stay hidden until a dealer signs in?"] },
+      { title: "What each dealer pays", paragraphs: ["Most wholesalers have more than one price for the same item. Write down every reason a price changes."], list: ["A price list for each dealer or group.", "A lower price for a bigger quantity.", "Prices that change with city or transport."] },
+      { title: "Quantities and stock", list: ["The smallest order you accept, for each item and in total.", "Case packs, such as 12 or 24 pieces.", "Whether dealers may order what is not in stock."] },
+      { title: "Approval and payment", list: ["Which orders need your approval before packing?", "Who gets credit, how much and for how many days?", "How do you stop new orders when old bills are unpaid?", "Which details must go on the GST invoice?"] },
+      { title: "What it must connect to", paragraphs: ["If your stock and bills are already in accounting software, decide which system is the main one. Two systems that both change stock will disagree."] },
+      { title: "Start small", paragraphs: ["Begin with ten dealers who already order often and your fifty best-selling items. Keep taking phone orders while they try it. Fix what confuses them, then add the rest."] },
+      { title: "How ZAREF does it", paragraphs: ["B2B ordering is not a switch in our standard plans. Our team plans it with you and builds it, with the scope and price agreed first."] },
+    ],
+    next: { href: "/contact", label: "Tell us how your dealers order" },
+  },
+  {
     slug: "cod-return-cost",
     topic: "Cash on delivery",
     title: "What a returned COD parcel really costs",

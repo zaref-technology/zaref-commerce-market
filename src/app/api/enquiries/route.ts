@@ -30,6 +30,8 @@ export async function POST(request: Request) {
       signal: AbortSignal.timeout(8_000),
     });
     if (!response.ok) throw new Error(`Leads address answered ${response.status}`);
+    // A Google Apps Script that crashes still answers 200, with an error page. Ours answers "ok" once the row is written.
+    if (new URL(target).hostname === "script.google.com" && (await response.text()).trim() !== "ok") throw new Error("The sheet script did not answer ok");
   } catch (error) {
     console.error("Enquiry was not saved:", error instanceof Error ? error.message : "unknown error");
     return Response.json({ error: "not_saved" }, { status: 502 });

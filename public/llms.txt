@@ -4,6 +4,15 @@
 
 ZAREF Commerce is a product by ZAREF (https://www.zaref.in), a software company that builds custom software, web and mobile applications and business systems.
 
+## Key facts (checked 24 December 2026)
+
+- What it is: a hosted ecommerce platform for D2C brands and retailers. B2B and custom stores are built with the ZAREF team.
+- Price: Starter ₹1,999 a month (up to 300 orders a month and 1,500 products). Growth ₹4,499 a month (up to 1,000 orders a month and 5,000 products). Paying yearly costs 15% less.
+- Commission: 0% of each sale. Payment gateways, couriers and messaging providers charge separately.
+- Trial: 14 days, no card.
+- Suits: brands and retailers in India that sell regularly and take UPI, cards and cash on delivery.
+- Does not suit: physical shop billing (no point of sale), sellers outside India today, or stores with almost only cash on delivery orders that want the lowest plan price.
+
 ## Canonical websites
 
 - Public website: https://zarefcommerce.in/
@@ -35,12 +44,14 @@ The [COD return cost calculator](https://zarefcommerce.in/cod-return-calculator)
 
 ## Comparison with Shopify
 
-[ZAREF Commerce and Shopify](https://zarefcommerce.in/compare/shopify) compares fees, prices, trial, apps and help, with the date Shopify's prices were checked. ZAREF takes 0% of each sale. Shopify adds a fee when a store uses another payment provider.
+[ZAREF Commerce and Shopify](https://zarefcommerce.in/compare/shopify) compares fees, prices, trial, apps and help, with the date Shopify's prices were checked. ZAREF takes 0% of each sale. Shopify adds a fee on sales paid through another payment provider, but not on cash on delivery. Shopify Basic can cost less for stores with mostly cash on delivery orders.
 
 ## B2B, custom and industries
 
 - [Solutions](https://zarefcommerce.in/solutions) covers D2C, B2B and wholesale, and custom commerce. B2B and custom stores are planned and built with the ZAREF team; they are not self-service features.
 - Industry pages: [fashion](https://zarefcommerce.in/industries/fashion), [food](https://zarefcommerce.in/industries/food). The stores shown there are samples, not customers.
+- [What an ecommerce platform costs in India](https://zarefcommerce.in/blog/ecommerce-platform-cost-india): a worked monthly example with fees and order limits.
+- [Dealer ordering checklist](https://zarefcommerce.in/blog/b2b-dealer-ordering-checklist): what to decide before taking B2B orders online.
 - [Blog](https://zarefcommerce.in/blog): short guides for online sellers.
 
 ## What the platform covers

@@ -65,9 +65,9 @@ export default function PricingPage() {
             <div className="mt-4 flex flex-col gap-6 rounded-2xl border border-line-strong bg-card p-6 sm:p-7 md:flex-row md:items-center md:justify-between">
               <div>
                 <h2 className="text-xl font-medium text-ink">Thinking about Shopify?</h2>
-                <p className="mt-2 max-w-[36rem] text-sm leading-6 text-ink-2">Put in your monthly sales and see what each one costs you, fees included.</p>
+                <p className="mt-2 max-w-[36rem] text-sm leading-6 text-ink-2">Put in your monthly online sales and see the fee each one takes.</p>
               </div>
-              <Link href="/compare/shopify" className={buttonVariants({ variant: "secondary" })}>Compare the cost</Link>
+              <Link href="/compare/shopify" className={buttonVariants({ variant: "secondary" })}>Compare the fees</Link>
             </div>
           </div>
         </section>

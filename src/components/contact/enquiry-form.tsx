@@ -2,6 +2,7 @@
 import { CircleCheck, Mail, MessageCircle } from "lucide-react";
 import { useId, useRef, useState, type FormEvent, type ReactNode } from "react";
 import { buttonVariants } from "@/components/ui/button";
+import { legalReady } from "@/config/legal";
 import { emailLink, whatsappLink } from "@/config/site";
 import { track } from "@/lib/analytics";
 import type { EnquiryFields as Fields } from "@/lib/enquiry";
@@ -160,9 +161,10 @@ export function EnquiryForm({ save = false }: { save?: boolean }) {
       {save && <input ref={trap} type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="absolute -left-[9999px] size-px" />}
       {status === "failed" && <p role="alert" className="mt-6 text-[15px] leading-6 text-ink">We could not save your enquiry. Please send it on WhatsApp or by email.</p>}
       <div className="mt-7 flex flex-col gap-3 border-t border-line pt-6 sm:flex-row sm:items-center">
-        {save && status !== "failed" ? (
+        {save && status !== "failed" ? (<>
           <button type="submit" disabled={status === "sending"} className={buttonVariants({ size: "lg" })}>{status === "sending" ? "Sending…" : "Send enquiry"}</button>
-        ) : <>
+          <p className="text-xs leading-5 text-ink-3 sm:ml-2">Your details go to the ZAREF team.{legalReady && <> See our <a href="/privacy" className="text-accent hover:underline">privacy policy</a>.</>}</p>
+        </>) : <>
         <button type="submit" className={buttonVariants({ size: "lg" })}>
           <MessageCircle size={18} strokeWidth={1.5} aria-hidden="true" />
           Send on WhatsApp

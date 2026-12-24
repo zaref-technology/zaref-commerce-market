@@ -104,6 +104,16 @@ export default async function PostPage({ params }: Props) {
             </section>
           ))}
           <Link href={post.next.href} className={buttonVariants({ size: "lg" }) + " mt-14"}>{post.next.label} <ArrowRight size={18} aria-hidden="true" /></Link>
+          <nav aria-label="More guides" className="mt-16 border-t border-line-strong pt-8">
+            <h2 className="text-sm text-ink-3">More guides</h2>
+            <ul className="mt-3">
+              {posts.filter((item) => item.slug !== post.slug).slice(0, 3).map((item) => (
+                <li key={item.slug} className="border-b border-line">
+                  <Link href={`/blog/${item.slug}`} className="flex min-h-14 items-center justify-between gap-4 py-3 text-[17px] text-ink hover:text-accent">{item.title}<ArrowRight size={18} strokeWidth={1.5} className="shrink-0 text-ink-3" aria-hidden="true" /></Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
         </article>
         <FinalCtaSection />
       </main>

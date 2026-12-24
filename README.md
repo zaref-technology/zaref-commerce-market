@@ -96,5 +96,5 @@ The site shares the 1200 × 630 JPEG in `src/assets/zaref-commerce.jpg` at `/ope
 - `NEXT_PUBLIC_GA_ID` turns on Google Analytics and counts trial, WhatsApp, call, email and enquiry clicks.
 - `LEADS_WEBHOOK_URL` makes the contact form save each enquiry through `/api/enquiries`. See `docs/leads-google-sheet.md` for a Google Sheet. Both are read when the site is built.
 - `src/config/legal.ts` holds the business details for `/privacy`, `/terms` and `/refund-policy`. The three pages answer 404 and stay out of the footer and sitemap until every value is filled in.
-- `src/data/shopify.ts` holds the Shopify prices on `/compare/shopify`, with the date they were checked.
+- `src/data/shopify.ts` holds the Shopify prices on `/compare/shopify`, with the date they were checked. The cost article in `src/data/posts.ts` and the key facts in `public/llms.txt` repeat plan prices in words, so update them together.
 - `src/data/industries.ts` and `src/data/posts.ts` hold the industry pages and blog articles.

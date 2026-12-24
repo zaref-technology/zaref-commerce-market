@@ -71,7 +71,7 @@ export function pageGraph(path: PagePath, mainEntity?: object) {
     description: siteConfig.description,
     publisher,
     creator: publisher,
-    offers: path === "/pricing" ? planOffers() : undefined,
+    offers: planOffers(),
   };
 
   return {

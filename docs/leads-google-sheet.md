@@ -26,4 +26,6 @@ function doPost(event) {
 4. In Vercel, open the project's **Settings → Environment Variables** and add `LEADS_WEBHOOK_URL` with that URL, for Production.
 5. Redeploy, then send a test enquiry from `/contact` and check the sheet.
 
+The website treats an enquiry as saved only when the script answers `ok`, so keep that line. If the script fails, the visitor is asked to send the enquiry on WhatsApp or by email instead.
+
 Keep the URL private: anyone who has it can add rows. To be told about each lead, turn on **Tools → Notification settings** in the sheet.
