@@ -8,7 +8,7 @@ const portraitQuery = "(max-aspect-ratio: 4/5)";
 // Both edits cut to the next merchant at 3, 6, 9 and 12 seconds.
 const sceneSeconds = 3;
 const headlines = [
-  ["Take your brand", "across India."],
+  ["Take your brand", "further."],
   ["Run your store", "from anywhere."],
   ["Launch your", "next collection."],
   ["Track orders", "door to door."],

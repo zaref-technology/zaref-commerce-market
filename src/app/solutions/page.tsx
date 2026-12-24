@@ -45,7 +45,7 @@ export default function SolutionsPage() {
       <main>
         <PageHero
           label="Solutions"
-          title="Online stores for Indian brands and retailers"
+          title="Online stores for brands, retailers and growing teams"
           lead={`Start a D2C brand on your own domain, bring an existing shop online or share order fulfilment across a team.${siteConfig.selfServeSignup ? "" : " Merchant access is set up with the ZAREF team."}`}
           actions={<Link href={startAction.href} className={buttonVariants({ size: "lg" })}>{startAction.label}</Link>}
         />

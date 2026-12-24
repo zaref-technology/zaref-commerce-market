@@ -12,7 +12,7 @@ export const startingPrice = monthly.length
 export const pages = {
   "/": {
     label: "Home",
-    title: "Ecommerce Platform for Indian Brands | ZAREF Commerce",
+    title: "Ecommerce Platform for Brands & Retailers | ZAREF Commerce",
     description: siteConfig.description,
   },
   "/features": {
@@ -23,7 +23,7 @@ export const pages = {
   "/solutions": {
     label: "Solutions",
     title: "Ecommerce for D2C Brands & Retailers | ZAREF Commerce",
-    description: "See how Indian D2C brands, independent retailers and growing teams can launch a branded store, import stock and manage online orders together.",
+    description: "See how D2C brands, independent retailers and growing teams can launch a branded store, import stock and manage online orders together.",
   },
   "/integrations": {
     label: "Integrations",
@@ -42,8 +42,8 @@ export const pages = {
   },
   "/about": {
     label: "About",
-    title: "About ZAREF Commerce | Built for Indian Businesses",
-    description: "Learn why ZAREF built an ecommerce platform that brings the online storefront, product catalogue, stock and orders together for Indian merchants.",
+    title: "About ZAREF Commerce | Who Builds It and Why",
+    description: "Learn why ZAREF built an ecommerce platform that brings the online storefront, product catalogue, stock and orders together for merchants.",
   },
   "/contact": {
     label: "Contact",

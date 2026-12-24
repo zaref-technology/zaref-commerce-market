@@ -2,7 +2,7 @@ const merchantUrl = "https://merchant.zarefcommerce.in";
 
 export const siteConfig = {
   name: "ZAREF Commerce",
-  description: "Build an online store for your brand in India. Manage products, stock, payments, GST invoices, cash on delivery and shipping with ZAREF Commerce.",
+  description: "Build your own online store with ZAREF Commerce. Manage products, stock, payments, invoices and shipping in one place, with 0% commission on sales.",
   url: "https://zarefcommerce.in",
   merchantUrl,
   merchantLoginUrl: `${merchantUrl}/login`,

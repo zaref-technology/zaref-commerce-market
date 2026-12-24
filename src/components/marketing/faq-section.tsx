@@ -5,7 +5,7 @@ import { Plus } from "lucide-react";
 import { siteConfig } from "@/config/site";
 
 const faqs = [
-  { question: "What is ZAREF Commerce?", answer: "ZAREF Commerce is an ecommerce platform for Indian businesses. You can build a store on your own domain and manage products, payments, stock, orders and shipping from one workspace." },
+  { question: "What is ZAREF Commerce?", answer: "ZAREF Commerce is an ecommerce platform for businesses that sell products. You can build a store on your own domain and manage products, payments, stock, orders and shipping from one workspace." },
   { question: "Who is ZAREF Commerce designed for?", answer: "ZAREF Commerce is designed for D2C brands, independent retailers and teams moving from in-store or chat-based sales to their own online store." },
   {
     question: "How much does ZAREF Commerce cost?",
